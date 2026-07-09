@@ -1,0 +1,22 @@
+# Environment
+config/.env
+.env
+
+# Local data state
+data/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+
+# Spotipy cache
+.cache*
+
+# macOS
+.DS_Store
