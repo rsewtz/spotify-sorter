@@ -1,4 +1,4 @@
-# Spotify Sorter — Decision Contract v1
+# Spotify Sorter — Decision Contract v2
 
 ## Input schema (per song)
 
@@ -25,14 +25,16 @@ Genre signal includes: `country`, `country pop`, `country rock`, `bro-country`, 
 
 A dance-beat country crossover still counts as Country unless the genre tag itself is dominated by EDM/dance terms. **Genre tag wins over vibe.**
 
-### Chill
-Genre signal includes: `lo-fi`, `acoustic`, `chillhop`, `ambient`, `downtempo`, `indie folk`, `singer-songwriter`, or slow-tempo acoustic pop/ballad.
+### Indie/Dream Pop
+Genre signal includes: `indie pop`, `indie rock`, `dream pop`, `psychedelic pop`, or synth-driven melodic pop with a mellower (non-club) energy.
+
+**Core test:** Melodic, atmospheric production without a dance/club drop structure — distinct from EDM/Party by energy and structure, not just tempo.
 
 ---
 
 ## Exclusion rule (strict, non-negotiable)
 
-Exclude if the primary genre is `rap`/`hip-hop`, even if a secondary vibe plausibly fits Chill.
+Exclude if the primary genre is `rap`/`hip-hop`, even if a secondary vibe plausibly fits Indie/Dream Pop.
 
 Exclude by default whenever a song doesn't clearly signal into one of the three genre definitions above — rock, metal, classical, pop-punk, straight pop with no crossover signal, etc.
 
@@ -76,7 +78,7 @@ If two buckets are roughly equally plausible (genuine crossover — e.g. upbeat 
 ```json
 {
   "track_id": "...",
-  "bucket": "EDM/Party | Country | Chill | Exclude",
+  "bucket": "EDM/Party | Country | Indie/Dream Pop | Exclude",
   "confidence": 0,
   "reasoning": "one line, plain language",
   "route": "auto-file | review-queue",
