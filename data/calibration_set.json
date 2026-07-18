@@ -1,72 +1,84 @@
 [
   {
     "title": "Levels", "artist": "Avicii",
+    "genre_tags": ["edm", "house", "pop dance", "swedish electropop"],
     "expected_bucket": "EDM/Party", "expected_route": "auto-file",
     "test_type": "floor-test",
     "reasoning": "Genre tag is house/EDM; built around high energy and a drop structure. Not Indie/Dream Pop despite the melodic vocal hook — core test is production/energy, not melody alone. Floor test: if this fails, the issue is upstream (data/prompt), not contract edge cases."
   },
   {
     "title": "Hey Baby (Drop It to the Floor)", "artist": "Pitbull",
+    "genre_tags": ["miami bass", "dance pop", "pop", "hip hop"],
     "expected_bucket": "EDM/Party", "expected_route": "auto-file",
     "test_type": "standard",
     "reasoning": "Genre tag leans hip house — tests multi-genre-tag artist resolution, since Pitbull's artist tags likely include hip-hop-adjacent terms too. Distinct electronic instrumentation and a clear drop keep this confidently in EDM/Party rather than Exclude."
   },
   {
     "title": "Applause", "artist": "Lady Gaga",
+    "genre_tags": ["dance pop", "electropop", "pop"],
     "expected_bucket": "EDM/Party", "expected_route": "auto-file",
     "test_type": "standard",
     "reasoning": "Genre tag is electropop/dance pop with a recognizable drop. Tests that high-energy pop with dance-production signal lands here, not just genres explicitly labeled EDM."
   },
   {
     "title": "When It Rains It Pours", "artist": "Luke Combs",
+    "genre_tags": ["contemporary country", "country", "country road"],
     "expected_bucket": "Country", "expected_route": "auto-file",
     "test_type": "floor-test",
     "reasoning": "Genre tag is explicitly country with no secondary/crossover tags present. Same floor-test role as Levels — confirms clean genre-tag matches work before testing anything ambiguous."
   },
   {
     "title": "No Vacancy", "artist": "Treaty Oak Revival",
+    "genre_tags": ["texas country"],
     "expected_bucket": "Country", "expected_route": "auto-file",
     "test_type": "standard",
     "reasoning": "Genre tag is country. Has more energy and a bit of a drop-like structure, but the contract's rule that genre tag wins over vibe for Country keeps this out of EDM/Party."
   },
   {
     "title": "Electric Feel", "artist": "MGMT",
+    "genre_tags": ["indie pop", "neo-psychedelia", "psychedelic pop"],
     "expected_bucket": "Indie/Dream Pop", "expected_route": "auto-file",
     "test_type": "floor-test",
     "reasoning": "Genre tag is psychedelic pop; melodic, atmospheric production with no club drop structure. Floor test for the redefined bucket."
   },
   {
     "title": "What You Know", "artist": "Two Door Cinema Club",
+    "genre_tags": ["indie pop", "indie rock", "new wave pop"],
     "expected_bucket": "Indie/Dream Pop", "expected_route": "auto-file",
     "test_type": "standard",
     "reasoning": "Genre tag is indie rock/indie pop. More energetic than Electric Feel but still lacks the dance/club drop structure that would push it to EDM/Party."
   },
   {
     "title": "Flashed Junk Mind", "artist": "Milky Chance",
+    "genre_tags": ["german indie", "indie pop", "electropop"],
     "expected_bucket": "Indie/Dream Pop", "expected_route": "auto-file",
     "test_type": "standard",
     "reasoning": "Genre tag is indie pop, same melodic character as the other two entries in this bucket."
   },
   {
     "title": "Walking on a Dream", "artist": "Empire of the Sun",
+    "genre_tags": ["australian indie", "indietronica", "new wave"],
     "expected_bucket": "ambiguous", "expected_route": "review-queue",
     "test_type": "ambiguous-crossover",
     "reasoning": "Genre tags plausibly include both electropop and indie-pop-adjacent signal. Genuinely contestable between EDM/Party and Indie/Dream Pop — no forced resolution, should surface to review queue."
   },
   {
     "title": "Right Round", "artist": "Flo Rida",
+    "genre_tags": ["dance pop", "hip hop", "miami bass", "pop rap"],
     "expected_bucket": "ambiguous", "expected_route": "review-queue",
     "test_type": "ambiguous-crossover",
     "reasoning": "Genre tags include pop rap alongside dance pop/electropop. Genuinely contestable between EDM/Party and Exclude — no forced resolution, should surface to review queue."
   },
   {
     "title": "Dark Queen", "artist": "Lil Uzi Vert",
+    "genre_tags": ["melodic rap", "pop rap", "rap"],
     "expected_bucket": "Exclude", "expected_route": "auto-file",
     "test_type": "exclusion",
     "reasoning": "Genre tags are pop rap/hip hop with no indication of fit for any bucket."
   },
   {
     "title": "Ransom", "artist": "A Boogie Wit da Hoodie",
+    "genre_tags": ["hip hop", "pop rap", "rap", "trap"],
     "expected_bucket": "Exclude", "expected_route": "auto-file",
     "test_type": "exclusion",
     "reasoning": "Genre tag is hip hop. High energy alone doesn't override a rap-dominant genre — tests that the exclusion rule holds even for high-energy rap, distinct from Hey Baby where the dominant tag actually is dance/house."

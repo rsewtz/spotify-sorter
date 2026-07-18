@@ -1,4 +1,4 @@
-# Spotify Sorter — Decision Contract v2
+# Spotify Sorter — Decision Contract v5
 
 ## Input schema (per song)
 
@@ -60,6 +60,40 @@ Exclude by default whenever a song doesn't clearly signal into one of the three 
 ## Tie-break rule
 
 If two buckets are roughly equally plausible (genuine crossover — e.g. upbeat country with a dance beat where genre tags are mixed), route to the **review queue** tagged `ambiguous-crossover`, regardless of whether the confidence score alone would have cleared 70.
+
+---
+
+## Dance/hip-hop tag dominance rule
+
+### Generic tag exclusion
+
+The tag `pop` alone is too generic to indicate genre family and must be **excluded from the dance/hip-hop tally entirely** — it counts toward neither side.
+
+### Dominance rule
+
+Among a song's remaining tags, count **dance-family tags** (`dance pop`, `house`, `edm`, `miami bass`, `dubstep`, `trance`, `electro`, and `electropop` when qualified as dance-oriented per the bare electropop disambiguation rule) against **hip-hop-family tags** (`hip hop`, `rap`, `pop rap`, `trap`, `melodic rap`).
+
+This rule applies only when at least one tag from either family is present.
+
+- If the counts are **unequal**, classify into the majority family's bucket (EDM/Party or Exclude) at standard confidence — no minimum margin required.
+- If the counts are **exactly equal**, treat as `ambiguous-crossover` and route to the **review queue**, regardless of the raw confidence score.
+
+This rule takes precedence over the plain exclusion rule whenever both families are meaningfully represented in the tag set.
+
+---
+
+## Hybrid indie/electronic term rule
+
+Genre tags that inherently blend electronic production with indie sensibility — such as `indietronica` — act as a standalone `ambiguous-crossover` signal between **EDM/Party** and **Indie/Dream Pop**, even when no separate explicit dance/EDM tag is present. The hybrid term itself is sufficient to trigger review-queue routing.
+
+---
+
+## Bare electropop disambiguation rule
+
+The tag `electropop` alone is **not** a reliable EDM/Party signal — Spotify applies it broadly to both club-forward production and lightly synth-textured indie music.
+
+- Only treat `electropop` as qualifying for **EDM/Party** when it appears alongside at least one other clear dance-family tag: `dance pop`, `house`, `edm`, `miami bass`, `dubstep`, `trance`, or `electro`.
+- If `electropop` appears **without** another dance-family tag, and instead alongside indie/folk-family tags (`indie pop`, `indie rock`, `indie folk`, `folk pop`, `german indie`, `dream pop`, `psychedelic pop`), classify according to the **Indie/Dream Pop** definition at standard confidence. This is not a crossover case — do not route to review queue on that basis alone.
 
 ---
 
