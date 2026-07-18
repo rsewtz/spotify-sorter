@@ -2,8 +2,11 @@
 config/.env
 .env
 
-# Local data state
-data/
+# Local data state — ignore by default, explicitly track curated files.
+# Must use data/* (not data/) so negation patterns can pierce through.
+data/*
+!data/calibration_set.json
+!data/artist_genre_cache.json
 
 # Python
 __pycache__/

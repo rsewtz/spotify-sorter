@@ -1,3 +1,13 @@
+"""
+Run the classifier against the calibration set and report pass/fail for every entry.
+
+Calibration entries carry embedded, manually-verified genre tags. These are injected
+into the classifier's in-memory cache before any classification runs, so the cache file
+(data/artist_genre_cache.json) does not need to exist for calibration to work.
+
+For entries without genre_tags, the classifier falls back to its normal cache lookup
+(live → model_inferred) just as it would for a full library run.
+"""
 import json
 import sys
 from pathlib import Path
@@ -5,33 +15,17 @@ from pathlib import Path
 _project_root = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(_project_root / "src"))
 
-from auth import get_spotify_client
-from classifier import classify_song
-
-
-def fetch_spotify_metadata(sp, title: str, artist: str) -> dict:
-    """Live Spotify fallback — only called when genre_tags is absent from the entry."""
-    results = sp.search(q=f"track:{title} artist:{artist}", type="track", limit=1)
-    tracks = results["tracks"]["items"]
-    if not tracks:
-        return {"album": None, "genre_tags": []}
-
-    track = tracks[0]
-    album = track["album"]["name"]
-    artist_id = track["artists"][0]["id"]
-    artist_info = sp.artist(artist_id)
-    genre_tags = artist_info.get("genres", [])
-
-    return {"album": album, "genre_tags": genre_tags}
+from classifier import classify_song, inject_verified
 
 
 def main():
     calibration_path = _project_root / "data" / "calibration_set.json"
     entries = json.loads(calibration_path.read_text())
 
-    # Only init Spotify client if at least one entry is missing genre_tags.
-    needs_spotify = any("genre_tags" not in e for e in entries)
-    sp = get_spotify_client() if needs_spotify else None
+    # Inject verified genres into the in-memory cache before any classify calls.
+    for entry in entries:
+        if "genre_tags" in entry:
+            inject_verified(entry["artist"], entry["genre_tags"])
 
     total = len(entries)
     mismatches = 0
@@ -46,21 +40,17 @@ def main():
         expected_route = entry["expected_route"]
         test_type = entry["test_type"]
 
-        if "genre_tags" in entry:
-            meta = {"album": entry.get("album"), "genre_tags": entry["genre_tags"]}
-            genre_source = "json"
-        else:
-            meta = fetch_spotify_metadata(sp, title, artist)
-            genre_source = "spotify"
-        result = classify_song(title, artist, meta["album"], meta["genre_tags"])
+        result = classify_song(title, artist_name=artist, album=None)
 
         actual_bucket = result["bucket"]
         actual_route = result["route"]
         actual_confidence = result["confidence"]
+        actual_raw = result["raw_confidence"]
         actual_review_reason = result["review_reason"]
         actual_reasoning = result["reasoning"]
+        data_source = result["data_source"]
 
-        # For ambiguous entries the bucket is genuinely contested — only the route is checked.
+        # For ambiguous entries the bucket is genuinely contested — only route is checked.
         if expected_bucket == "ambiguous":
             passed = actual_route == expected_route
         else:
@@ -70,11 +60,17 @@ def main():
             mismatches += 1
 
         status = "PASS" if passed else "FAIL"
+        conf_str = (
+            f"confidence: {actual_confidence} (raw {actual_raw} − 20 penalty)"
+            if data_source == "model_inferred"
+            else f"confidence: {actual_confidence}"
+        )
+
         print(f"[{status}] {title} — {artist}  ({test_type})")
-        print(f"  Genre tags : {', '.join(meta['genre_tags']) or 'none'}  [{genre_source}]")
+        print(f"  Source     : {data_source}")
 
         if passed:
-            print(f"  Bucket     : {actual_bucket}  (confidence: {actual_confidence})")
+            print(f"  Bucket     : {actual_bucket}  ({conf_str})")
             print(f"  Route      : {actual_route}  (review_reason: {actual_review_reason})")
             print(f"  Reasoning  : {actual_reasoning}")
         else:
@@ -89,7 +85,7 @@ def main():
                 f"  Route      : expected={expected_route!r}  actual={actual_route!r}"
                 f"  {'ok' if route_match else '!! MISMATCH'}"
             )
-            print(f"  Confidence : {actual_confidence}")
+            print(f"  {conf_str}")
             print(f"  Reasoning  : {actual_reasoning}")
 
         print()

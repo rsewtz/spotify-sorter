@@ -1,4 +1,4 @@
-# Spotify Sorter — Decision Contract v5
+# Spotify Sorter — Decision Contract v6
 
 ## Input schema (per song)
 
@@ -94,6 +94,22 @@ The tag `electropop` alone is **not** a reliable EDM/Party signal — Spotify ap
 
 - Only treat `electropop` as qualifying for **EDM/Party** when it appears alongside at least one other clear dance-family tag: `dance pop`, `house`, `edm`, `miami bass`, `dubstep`, `trance`, or `electro`.
 - If `electropop` appears **without** another dance-family tag, and instead alongside indie/folk-family tags (`indie pop`, `indie rock`, `indie folk`, `folk pop`, `german indie`, `dream pop`, `psychedelic pop`), classify according to the **Indie/Dream Pop** definition at standard confidence. This is not a crossover case — do not route to review queue on that basis alone.
+
+---
+
+## Data source and confidence adjustment rule
+
+Every song's genre data has one of three sources:
+
+| Source | Meaning |
+|---|---|
+| `live` | Confirmed Spotify artist tags fetched at runtime |
+| `model_inferred` | Spotify returned no tags; classification based on the model's own knowledge of the artist, title, and album |
+| `verified` | Manually confirmed — e.g. calibration set entries with embedded genre tags |
+
+For **`model_inferred`** sources, apply a flat **−20 point penalty** to the classifier's raw confidence score before checking it against the 70-point auto-file threshold. A song with a raw confidence of 85 would be evaluated as 65 and routed to review queue.
+
+This penalty does **not** apply to `live` or `verified` sources.
 
 ---
 
