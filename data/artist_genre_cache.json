@@ -1,0 +1,7972 @@
+{
+  "3VRyybsQu0MDG0F2LBxnv7": {
+    "artist_name": "Noizu",
+    "genre_tags": [
+      "house",
+      "tech house",
+      "dance pop",
+      "edm"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:02:20.141537+00:00"
+  },
+  "0qc4BFxcwRFZfevTck4fOi": {
+    "artist_name": "fakemink",
+    "genre_tags": [
+      "indie pop",
+      "bedroom pop",
+      "lo-fi",
+      "alternative pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:02:21.874906+00:00"
+  },
+  "0TnOYISbd1XYRBk9myaseg": {
+    "artist_name": "Pitbull",
+    "genre_tags": [
+      "dance pop",
+      "pop rap",
+      "miami bass",
+      "reggaeton",
+      "edm"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:02:23.956437+00:00"
+  },
+  "3aQeKQSyrW4qWr35idm0cy": {
+    "artist_name": "T-Pain",
+    "genre_tags": [
+      "hip hop",
+      "r&b",
+      "pop rap",
+      "crunk"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:02:25.535290+00:00"
+  },
+  "49PMuy6NcPMzcK0sxVzygs": {
+    "artist_name": "MODULATE",
+    "genre_tags": [
+      "industrial",
+      "electro-industrial",
+      "ebm",
+      "dark electro"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:02:27.792245+00:00"
+  },
+  "1BhWF9W2PngtPSyobKg0rP": {
+    "artist_name": "Pia Mia",
+    "genre_tags": [
+      "pop",
+      "r&b",
+      "dance pop",
+      "teen pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:02:31.191857+00:00"
+  },
+  "7bXgB6jMjp9ATFy66eO08Z": {
+    "artist_name": "Chris Brown",
+    "genre_tags": [
+      "r&b",
+      "pop",
+      "hip hop",
+      "dance pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:02:32.907370+00:00"
+  },
+  "5LHRHt1k9lMyONurDHEdrp": {
+    "artist_name": "Tyga",
+    "genre_tags": [
+      "hip hop",
+      "rap",
+      "west coast rap",
+      "pop rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:02:35.111782+00:00"
+  },
+  "5Pb27ujIyYb33zBqVysBkj": {
+    "artist_name": "R\u00dcF\u00dcS DU SOL",
+    "genre_tags": [
+      "melodic house",
+      "indie dance",
+      "electronic",
+      "deep house"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:02:36.795847+00:00"
+  },
+  "2RQXRUsr4IW1f3mKyKsy4B": {
+    "artist_name": "Noah Kahan",
+    "genre_tags": [
+      "folk pop",
+      "indie folk",
+      "singer-songwriter",
+      "alternative folk"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:02:38.950489+00:00"
+  },
+  "6nS5roXSAGhTGr34W6n7Et": {
+    "artist_name": "Disclosure",
+    "genre_tags": [
+      "uk garage",
+      "deep house",
+      "dance pop",
+      "electronic"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:02:41.103697+00:00"
+  },
+  "4AVFqumd2ogHFlRbKIjp1t": {
+    "artist_name": "Alesso",
+    "genre_tags": [
+      "edm",
+      "electro house",
+      "progressive house",
+      "dance pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:02:42.838011+00:00"
+  },
+  "4NHQUGzhtTLFvgF5SZesLK": {
+    "artist_name": "Tove Lo",
+    "genre_tags": [
+      "pop",
+      "electropop",
+      "dance pop",
+      "indie pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:02:45.352082+00:00"
+  },
+  "4lgrPvofm0IT605L9OrOTN": {
+    "artist_name": "Jengi",
+    "genre_tags": [
+      "edm",
+      "dance pop",
+      "tropical house"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:02:46.799502+00:00"
+  },
+  "205i7E8fNVfojowcQSfK9m": {
+    "artist_name": "Dom Dolla",
+    "genre_tags": [
+      "tech house",
+      "house",
+      "edm",
+      "dance pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:02:48.981088+00:00"
+  },
+  "02DWGcShQivFepRvGJ7xhB": {
+    "artist_name": "Adriatique",
+    "genre_tags": [
+      "melodic techno",
+      "melodic house",
+      "deep house",
+      "afro house"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:02:50.925618+00:00"
+  },
+  "6KZDXtSj0SzGOV705nNeh3": {
+    "artist_name": "Kid Ink",
+    "genre_tags": [
+      "hip hop",
+      "rap",
+      "pop rap",
+      "r&b"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:02:52.874544+00:00"
+  },
+  "7kFfY4UjNdNyaeUgLIEbIF": {
+    "artist_name": "DeJ Loaf",
+    "genre_tags": [
+      "hip hop",
+      "rap",
+      "r&b",
+      "pop rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:02:54.551973+00:00"
+  },
+  "1HBjj22wzbscIZ9sEb5dyf": {
+    "artist_name": "Jonas Blue",
+    "genre_tags": [
+      "tropical house",
+      "dance pop",
+      "edm",
+      "uk dance"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:02:56.563483+00:00"
+  },
+  "5JsnFhU4OqgEtNXs7Sq1Vm": {
+    "artist_name": "Malive",
+    "genre_tags": [
+      "melodic house",
+      "afro house",
+      "progressive house",
+      "deep house"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:02:58.299953+00:00"
+  },
+  "2n0lFF6QKRjr0jGB9UIT1W": {
+    "artist_name": "nate band",
+    "genre_tags": [
+      "r&b",
+      "soul"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:03:04.181639+00:00"
+  },
+  "0teCLiKtsp6L5Frm67ryt2": {
+    "artist_name": "ext3nsion",
+    "genre_tags": [
+      "edm",
+      "electronic",
+      "dance pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:03:07.928413+00:00"
+  },
+  "2DnqqkzzDKm3vAoyHtn8So": {
+    "artist_name": "Uncle Kracker",
+    "genre_tags": [
+      "pop rock",
+      "country pop",
+      "soft rock",
+      "southern rock"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:03:09.668594+00:00"
+  },
+  "7c0XG5cIJTrrAgEC3ULPiq": {
+    "artist_name": "Ty Dolla $ign",
+    "genre_tags": [
+      "r&b",
+      "hip hop",
+      "trap",
+      "pop r&b"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:03:11.717522+00:00"
+  },
+  "3crnzLy8R4lVwaigKEOz7V": {
+    "artist_name": "E-40",
+    "genre_tags": [
+      "hip hop",
+      "west coast rap",
+      "gangsta rap",
+      "hyphy"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:03:13.971573+00:00"
+  },
+  "1GJLP5vEHWn08VOlzfR8ID": {
+    "artist_name": "Lex Amarni",
+    "genre_tags": [
+      "uk hip hop",
+      "rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:03:15.543230+00:00"
+  },
+  "1DW3WjdUKh9hvg2bh89IVw": {
+    "artist_name": "2muchmotion",
+    "genre_tags": [
+      "hip hop",
+      "rap",
+      "trap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:03:17.450860+00:00"
+  },
+  "2lSGSPrrUQjkg8e5xsZ0Wu": {
+    "artist_name": "countmyprada",
+    "genre_tags": [
+      "bedroom pop",
+      "indie pop",
+      "lo-fi"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:03:20.419148+00:00"
+  },
+  "63XBtGSEZINSyXylZxEUbv": {
+    "artist_name": "Victoria Mon\u00e9t",
+    "genre_tags": [
+      "r&b",
+      "pop",
+      "soul",
+      "contemporary r&b"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:03:22.030059+00:00"
+  },
+  "6GMYJwaziB4ekv1Y6wCDWS": {
+    "artist_name": "Soulja Boy",
+    "genre_tags": [
+      "hip hop",
+      "rap",
+      "crunk",
+      "southern hip hop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:03:23.875554+00:00"
+  },
+  "4OBJLual30L7gRl5UkeRcT": {
+    "artist_name": "T.I.",
+    "genre_tags": [
+      "hip hop",
+      "southern hip hop",
+      "trap",
+      "rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:03:26.066009+00:00"
+  },
+  "5pKCCKE2ajJHZ9KAiaK11H": {
+    "artist_name": "Rihanna",
+    "genre_tags": [
+      "pop",
+      "r&b",
+      "dance pop",
+      "hip hop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:03:28.148075+00:00"
+  },
+  "2jzc5TC5TVFLXQlBNiIUzE": {
+    "artist_name": "a-ha",
+    "genre_tags": [
+      "synth-pop",
+      "new wave",
+      "pop rock",
+      "80s pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:03:30.086785+00:00"
+  },
+  "0X2BH1fck6amBIoJhDVmmJ": {
+    "artist_name": "Ellie Goulding",
+    "genre_tags": [
+      "pop",
+      "electropop",
+      "dance pop",
+      "indie pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:03:32.094487+00:00"
+  },
+  "1h6Cn3P4NGzXbaXidqURXs": {
+    "artist_name": "Swedish House Mafia",
+    "genre_tags": [
+      "edm",
+      "progressive house",
+      "electro house",
+      "dance pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:03:33.986412+00:00"
+  },
+  "4RB2kk5dmocmMiHFBlmOEt": {
+    "artist_name": "Connie Constance",
+    "genre_tags": [
+      "indie pop",
+      "neo soul",
+      "alternative r&b"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:03:36.496997+00:00"
+  },
+  "60d24wfXkVzDSfLS6hyCjZ": {
+    "artist_name": "Martin Garrix",
+    "genre_tags": [
+      "edm",
+      "electro house",
+      "progressive house",
+      "dance pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:03:38.190980+00:00"
+  },
+  "7Io0XduXk7aOHFHA7sLru2": {
+    "artist_name": "Bonn",
+    "genre_tags": [
+      "pop",
+      "dance pop",
+      "electropop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:03:40.082999+00:00"
+  },
+  "31TPClRtHm23RisEBtV3X7": {
+    "artist_name": "Justin Timberlake",
+    "genre_tags": [
+      "pop",
+      "r&b",
+      "dance pop",
+      "funk",
+      "soul"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:03:42.911415+00:00"
+  },
+  "0jnsk9HBra6NMjO2oANoPY": {
+    "artist_name": "Flo Rida",
+    "genre_tags": [
+      "hip hop",
+      "pop rap",
+      "dance pop",
+      "r&b"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:03:44.691443+00:00"
+  },
+  "6LqNN22kT3074XbTVUrhzX": {
+    "artist_name": "Kesha",
+    "genre_tags": [
+      "pop",
+      "dance pop",
+      "electropop",
+      "party anthem"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:03:46.933012+00:00"
+  },
+  "4di9XZXeIgxV4a9rt11392": {
+    "artist_name": "TWOFACED",
+    "genre_tags": [
+      "pop",
+      "dance pop",
+      "electropop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:03:48.657040+00:00"
+  },
+  "1UGrSAPCJMKgZq7mWsq9vm": {
+    "artist_name": "Nikita W.",
+    "genre_tags": [
+      "dance pop",
+      "eurodance",
+      "europop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:03:50.321699+00:00"
+  },
+  "0GInfEJXl2kGPhSsVqEqXh": {
+    "artist_name": "Morgan Seatree",
+    "genre_tags": [
+      "dance pop",
+      "edm",
+      "electro house",
+      "remix"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:03:52.171259+00:00"
+  },
+  "7CajNmpbOovFoOoasH2HaY": {
+    "artist_name": "Calvin Harris",
+    "genre_tags": [
+      "edm",
+      "dance pop",
+      "electro house",
+      "uk dance"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:03:54.008810+00:00"
+  },
+  "09OK5GXLbMSjg8lOb4wRVT": {
+    "artist_name": "IDEMI",
+    "genre_tags": [
+      "r&b",
+      "soul",
+      "pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:03:55.524878+00:00"
+  },
+  "0dkFacPMrWkrQzjjhcMHb7": {
+    "artist_name": "Lustral",
+    "genre_tags": [
+      "trance",
+      "progressive trance",
+      "electronic"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:03:57.491427+00:00"
+  },
+  "5OrB6Jhhrl9y2PK0pSV4VP": {
+    "artist_name": "Young Money",
+    "genre_tags": [
+      "hip hop",
+      "trap",
+      "rap",
+      "southern hip hop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:03:59.129318+00:00"
+  },
+  "3TVXtAsR1Inumwj472S9r4": {
+    "artist_name": "Drake",
+    "genre_tags": [
+      "hip hop",
+      "rap",
+      "pop rap",
+      "canadian hip hop",
+      "r&b"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:04:01.177620+00:00"
+  },
+  "7gZfnEnfiaHzxARJ2LeXrf": {
+    "artist_name": "6ix9ine",
+    "genre_tags": [
+      "hip hop",
+      "rap",
+      "trap",
+      "brooklyn drill"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:04:02.972632+00:00"
+  },
+  "31W5EY0aAly4Qieq6OFu6I": {
+    "artist_name": "A Boogie Wit da Hoodie",
+    "genre_tags": [
+      "hip hop",
+      "trap",
+      "melodic rap",
+      "east coast hip hop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:04:04.967095+00:00"
+  },
+  "5P2rwRBgIN450RaJxdjYdA": {
+    "artist_name": "Kardinal Offishall",
+    "genre_tags": [
+      "canadian hip hop",
+      "hip hop",
+      "rap",
+      "dancehall"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:04:07.058142+00:00"
+  },
+  "0z4gvV4rjIZ9wHck67ucSV": {
+    "artist_name": "Akon",
+    "genre_tags": [
+      "r&b",
+      "pop",
+      "dancehall",
+      "afrobeats"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:04:09.068709+00:00"
+  },
+  "3hteYQFiMFbJY7wS0xDymP": {
+    "artist_name": "Gesaffelstein",
+    "genre_tags": [
+      "electronic",
+      "dark electro",
+      "techno",
+      "electro",
+      "french electronic"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:04:14.213677+00:00"
+  },
+  "1Xyo4u8uXC1ZmMpatF05PJ": {
+    "artist_name": "The Weeknd",
+    "genre_tags": [
+      "canadian pop",
+      "r&b",
+      "pop",
+      "dark pop",
+      "synth pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:04:15.995979+00:00"
+  },
+  "37hAfseJWi0G3Scife12Il": {
+    "artist_name": "City Girls",
+    "genre_tags": [
+      "hip hop",
+      "rap",
+      "miami hip hop",
+      "trap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:04:17.869870+00:00"
+  },
+  "07VmOvmuBp9G0gb8BTrpn0": {
+    "artist_name": "Mike Jones",
+    "genre_tags": [
+      "hip hop",
+      "southern hip hop",
+      "rap",
+      "crunk"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:04:19.376471+00:00"
+  },
+  "4Tw2N3wdvJPGEU7JqMxFfE": {
+    "artist_name": "Eddie Money",
+    "genre_tags": [
+      "classic rock",
+      "soft rock",
+      "arena rock",
+      "pop rock"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:04:21.458639+00:00"
+  },
+  "06HO1b1nd4kQzRakdZBTSc": {
+    "artist_name": "Omar+",
+    "genre_tags": [
+      "latin pop",
+      "reggaeton",
+      "urban latin"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:04:23.346684+00:00"
+  },
+  "2BhXOZ96YbOdXz8F6HVUw4": {
+    "artist_name": "Luke Dean",
+    "genre_tags": [
+      "country",
+      "country pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:04:25.958899+00:00"
+  },
+  "2Hkut4rAAyrQxRdof7FVJq": {
+    "artist_name": "Rush",
+    "genre_tags": [
+      "classic rock",
+      "progressive rock",
+      "hard rock",
+      "album rock"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:04:27.781291+00:00"
+  },
+  "2RpHsROrX075xfIwHn6B2U": {
+    "artist_name": "Chris de Burgh",
+    "genre_tags": [
+      "soft rock",
+      "adult contemporary",
+      "pop rock",
+      "folk rock"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:04:30.297834+00:00"
+  },
+  "3bO19AOone0ubCsfDXDtYt": {
+    "artist_name": "Myles Smith",
+    "genre_tags": [
+      "pop",
+      "indie pop",
+      "singer-songwriter"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:04:31.898584+00:00"
+  },
+  "3an9rnsXKPCAMlZgH4A0n4": {
+    "artist_name": "KETTAMA",
+    "genre_tags": [
+      "house",
+      "tech house",
+      "melodic house"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:04:33.846840+00:00"
+  },
+  "4xQ2BGOBUXgjxO2PAhrIyS": {
+    "artist_name": "Ayah Marar",
+    "genre_tags": [
+      "dance pop",
+      "edm",
+      "electropop",
+      "uk dance"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:04:37.223125+00:00"
+  },
+  "28ExwzUQsvgJooOI0X1mr3": {
+    "artist_name": "Jay Rock",
+    "genre_tags": [
+      "hip hop",
+      "west coast rap",
+      "gangsta rap",
+      "conscious hip hop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:04:39.478701+00:00"
+  },
+  "2YZyLoL8N0Wb9xBt1NhZWg": {
+    "artist_name": "Kendrick Lamar",
+    "genre_tags": [
+      "hip hop",
+      "west coast rap",
+      "conscious hip hop",
+      "rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:04:41.832401+00:00"
+  },
+  "7vXwfZyDp3spzIVNXDaTPN": {
+    "artist_name": "Metro Station",
+    "genre_tags": [
+      "pop rock",
+      "electropop",
+      "pop punk",
+      "indie pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:04:43.679606+00:00"
+  },
+  "0xRXCcSX89eobfrshSVdyu": {
+    "artist_name": "MEDUZA",
+    "genre_tags": [
+      "house",
+      "deep house",
+      "edm",
+      "dance pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:04:45.479584+00:00"
+  },
+  "2nm38smINjms1LtczR0Cei": {
+    "artist_name": "Goodboys",
+    "genre_tags": [
+      "dance pop",
+      "uk dance",
+      "house",
+      "edm"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:04:47.259465+00:00"
+  },
+  "085pc2PYOi8bGKj0PNjekA": {
+    "artist_name": "will.i.am",
+    "genre_tags": [
+      "pop",
+      "hip hop",
+      "edm",
+      "dance pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:04:49.641062+00:00"
+  },
+  "26dSoYclwsYLMAKD3tpOr4": {
+    "artist_name": "Britney Spears",
+    "genre_tags": [
+      "pop",
+      "dance pop",
+      "electropop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:04:51.253777+00:00"
+  },
+  "4QM5QCHicznALtX885CnZC": {
+    "artist_name": "Slayyyter",
+    "genre_tags": [
+      "pop",
+      "hyperpop",
+      "electropop",
+      "bubblegum bass"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:04:52.996452+00:00"
+  },
+  "18xgcedCGxFbqLbIQn5R8F": {
+    "artist_name": "Miami Sound Machine",
+    "genre_tags": [
+      "latin pop",
+      "dance pop",
+      "miami bass",
+      "latin dance",
+      "pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:04:55.537374+00:00"
+  },
+  "5IFCkqu9J6xdWeYMk5I889": {
+    "artist_name": "Gloria Estefan",
+    "genre_tags": [
+      "pop",
+      "dance pop",
+      "latin pop",
+      "tropical"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:04:57.758575+00:00"
+  },
+  "6HabM2PUM519iIxervGWSb": {
+    "artist_name": "Prospa",
+    "genre_tags": [
+      "melodic house",
+      "afro house",
+      "deep house",
+      "electronic"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:05:00.163537+00:00"
+  },
+  "7MdlXmq2HViAJWo9cf30sR": {
+    "artist_name": "Cloonee",
+    "genre_tags": [
+      "tech house",
+      "house",
+      "uk house",
+      "dance"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:05:02.119855+00:00"
+  },
+  "1EbIfIjVcauDatNO4vagL1": {
+    "artist_name": "Sybil",
+    "genre_tags": [
+      "dance pop",
+      "r&b",
+      "soul",
+      "eurodance"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:05:04.259479+00:00"
+  },
+  "4p5WgeiPSPpqPDs7T6OkWf": {
+    "artist_name": "ANOTR",
+    "genre_tags": [
+      "melodic house",
+      "tech house",
+      "progressive house",
+      "minimal techno"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:05:06.613979+00:00"
+  },
+  "6X5L6rmyvrWWu60Gx6exiZ": {
+    "artist_name": "54 Ultra",
+    "genre_tags": [
+      "pop",
+      "r&b"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:05:08.484228+00:00"
+  },
+  "2sf28o6euxEDpYkG9dMtuM": {
+    "artist_name": "Cartoon",
+    "genre_tags": [
+      "electronic",
+      "drum and bass",
+      "edm",
+      "future bass"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:05:11.875353+00:00"
+  },
+  "7BOIhtXWB8DCWOykIHF2dh": {
+    "artist_name": "J\u00e9ja",
+    "genre_tags": [
+      "french pop",
+      "chanson",
+      "pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:05:13.783412+00:00"
+  },
+  "0cA0C4yBNRaN2EZsE2wT3Y": {
+    "artist_name": "Daniel Levi",
+    "genre_tags": [
+      "electronic",
+      "indie pop",
+      "dance pop",
+      "electropop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:05:15.666871+00:00"
+  },
+  "6MF9fzBmfXghAz953czmBC": {
+    "artist_name": "Taio Cruz",
+    "genre_tags": [
+      "pop",
+      "dance pop",
+      "r&b",
+      "uk pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:05:17.622148+00:00"
+  },
+  "6eUKZXaKkcviH0Ku9w2n3V": {
+    "artist_name": "Ed Sheeran",
+    "genre_tags": [
+      "pop",
+      "singer-songwriter",
+      "folk pop",
+      "dance pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:05:19.617840+00:00"
+  },
+  "7HkdQ0gt53LP4zmHsL0nap": {
+    "artist_name": "Ella Mai",
+    "genre_tags": [
+      "r&b",
+      "pop",
+      "neo soul",
+      "uk r&b"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:05:21.324813+00:00"
+  },
+  "4DWuml4Jf6K81b5rAPwMb6": {
+    "artist_name": "Clementine Douglas",
+    "genre_tags": [
+      "indie pop",
+      "singer-songwriter",
+      "folk pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:05:23.205727+00:00"
+  },
+  "2aRd7rRSUjtZ6WPG5GsBO6": {
+    "artist_name": "Go Freek",
+    "genre_tags": [
+      "australian dance",
+      "edm",
+      "house",
+      "electro house"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:05:29.754920+00:00"
+  },
+  "0vMdRm1cBKsEK2vn1RY1Dh": {
+    "artist_name": "Enmity",
+    "genre_tags": [
+      "pop",
+      "dance pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:05:31.701928+00:00"
+  },
+  "4KFCL4hsA4NPuj9NwWUhjy": {
+    "artist_name": "LXMINAL",
+    "genre_tags": [
+      "pop",
+      "dance pop",
+      "electropop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:05:33.548709+00:00"
+  },
+  "1hzfo8twXdOegF3xireCYs": {
+    "artist_name": "Milky Chance",
+    "genre_tags": [
+      "indie pop",
+      "folk pop",
+      "indie folk",
+      "electro folk"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:05:35.287401+00:00"
+  },
+  "3b8QkneNDz4JHKKKlLgYZg": {
+    "artist_name": "Florida Georgia Line",
+    "genre_tags": [
+      "country",
+      "country pop",
+      "bro-country",
+      "pop country"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:05:37.181765+00:00"
+  },
+  "0SwO7SWeDHJijQ3XNS7xEE": {
+    "artist_name": "MGMT",
+    "genre_tags": [
+      "indie pop",
+      "psychedelic pop",
+      "neo-psychedelia",
+      "electropop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:05:39.147108+00:00"
+  },
+  "0VKTLKamj4IH8OfQbUL0kq": {
+    "artist_name": "Dem Franchize Boyz",
+    "genre_tags": [
+      "hip hop",
+      "southern hip hop",
+      "crunk",
+      "trap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:05:41.056081+00:00"
+  },
+  "1Xfmvd48oOhEWkscWyEbh9": {
+    "artist_name": "Lloyd",
+    "genre_tags": [
+      "r&b",
+      "pop r&b",
+      "soul"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:05:42.713938+00:00"
+  },
+  "4EPJlUEBy49EX1wuFOvtjK": {
+    "artist_name": "Becky Hill",
+    "genre_tags": [
+      "dance pop",
+      "uk dance",
+      "pop",
+      "edm"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:05:44.709810+00:00"
+  },
+  "5wCmhq5J2hPwL2r0eKurxn": {
+    "artist_name": "cass\u00f6",
+    "genre_tags": [
+      "dance pop",
+      "pop",
+      "edm"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:05:47.782065+00:00"
+  },
+  "5KKpBU5eC2tJDzf0wmlRp2": {
+    "artist_name": "RAYE",
+    "genre_tags": [
+      "pop",
+      "r&b",
+      "dance pop",
+      "uk pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:05:49.518033+00:00"
+  },
+  "5VadK1havLhK1OpKYsXv9y": {
+    "artist_name": "D-Block Europe",
+    "genre_tags": [
+      "uk rap",
+      "uk drill",
+      "trap",
+      "hip hop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:05:51.978619+00:00"
+  },
+  "7vk5e3vY1uw9plTHJAMwjN": {
+    "artist_name": "Alan Walker",
+    "genre_tags": [
+      "edm",
+      "electro house",
+      "pop dance",
+      "progressive electro house"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:05:53.615660+00:00"
+  },
+  "1xT5p0VBpnZDrvVSjX9sri": {
+    "artist_name": "Dash Berlin",
+    "genre_tags": [
+      "edm",
+      "trance",
+      "progressive trance",
+      "electro house"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:05:55.547837+00:00"
+  },
+  "3wE6Lb4RCyPMoXsnXV0ZPC": {
+    "artist_name": "Vikkstar",
+    "genre_tags": [
+      "pop",
+      "indie pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:05:57.132922+00:00"
+  },
+  "0AkpPlFLnr0VQwZQeMGht0": {
+    "artist_name": "Modjo",
+    "genre_tags": [
+      "french house",
+      "nu-disco",
+      "dance pop",
+      "euro house"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:05:59.336287+00:00"
+  },
+  "5wTdspmxzb8V4ZjvDodpBo": {
+    "artist_name": "A Touch Of Class",
+    "genre_tags": [
+      "eurodance",
+      "pop",
+      "dance pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:06:01.147963+00:00"
+  },
+  "0PEfbjTw85CAN5G0lz9n3p": {
+    "artist_name": "Pete Konemann",
+    "genre_tags": [
+      "pop",
+      "dance pop",
+      "europop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:06:03.448321+00:00"
+  },
+  "0NGAZxHanS9e0iNHpR8f2W": {
+    "artist_name": "Alok",
+    "genre_tags": [
+      "brazilian edm",
+      "dance pop",
+      "edm",
+      "house",
+      "tropical house"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:06:06.039257+00:00"
+  },
+  "40JyDxGqtYSowWYT2jaive": {
+    "artist_name": "Alan Fitzpatrick",
+    "genre_tags": [
+      "techno",
+      "uk techno",
+      "tech house"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:06:07.856746+00:00"
+  },
+  "2UNjfzEkfsdWVDwnuD6vdH": {
+    "artist_name": "bbyclose",
+    "genre_tags": [
+      "bedroom pop",
+      "indie pop",
+      "lo-fi pop",
+      "dream pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:06:09.528978+00:00"
+  },
+  "5IrxhrMyvZxzgPYrC9j2km": {
+    "artist_name": "Ian Asher",
+    "genre_tags": [
+      "pop",
+      "electropop",
+      "dance pop",
+      "indie pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:06:11.594753+00:00"
+  },
+  "3mMogqf2JyBUQZxFZlC79w": {
+    "artist_name": "Arden Jones",
+    "genre_tags": [
+      "indie pop",
+      "bedroom pop",
+      "alternative r&b",
+      "lo-fi pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:06:13.613300+00:00"
+  },
+  "3xlHQqCy1K3Rl1bRiQ0WBS": {
+    "artist_name": "Bass Mode",
+    "genre_tags": [
+      "edm",
+      "electro house",
+      "dance pop",
+      "bass house"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:12:31.568415+00:00"
+  },
+  "3BxjasMelf9pKaE4f7Y0So": {
+    "artist_name": "Chris Stussy",
+    "genre_tags": [
+      "deep house",
+      "melodic house",
+      "afro house",
+      "tech house"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:12:33.267221+00:00"
+  },
+  "3EoEOfPPbvev26JtNAXEdJ": {
+    "artist_name": "Tom Did It",
+    "genre_tags": [
+      "indie pop",
+      "alternative pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:12:34.799068+00:00"
+  },
+  "77zzf1o8drXBGsd63fmmki": {
+    "artist_name": "SMOKES",
+    "genre_tags": [
+      "indie rock",
+      "alternative rock"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:12:36.507372+00:00"
+  },
+  "63BjfOuDBzfzET4QZFKlDI": {
+    "artist_name": "Tommy Vee",
+    "genre_tags": [
+      "house",
+      "deep house",
+      "electronic",
+      "dance"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:12:37.878646+00:00"
+  },
+  "6L3o8wvn4HArKAxGBSbjOJ": {
+    "artist_name": "Keller",
+    "genre_tags": [
+      "melodic techno",
+      "progressive house",
+      "deep house"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:12:40.059463+00:00"
+  },
+  "1BghzchKdZSgjWIXiVDxW0": {
+    "artist_name": "Mauro Ferrucci",
+    "genre_tags": [
+      "deep house",
+      "house",
+      "afro house"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:12:41.941016+00:00"
+  },
+  "2WvLeseDGPX1slhmxI59G3": {
+    "artist_name": "Robin S",
+    "genre_tags": [
+      "dance pop",
+      "eurodance",
+      "house",
+      "90s dance"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:15:46.973240+00:00"
+  },
+  "68ocQOFVB9wvLiC1C1WjYp": {
+    "artist_name": "GREG 99",
+    "genre_tags": [
+      "pop",
+      "dance pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:15:48.608151+00:00"
+  },
+  "3IYUhFvPQItj6xySrBmZkd": {
+    "artist_name": "Creedence Clearwater Revival",
+    "genre_tags": [
+      "classic rock",
+      "swamp rock",
+      "rock",
+      "country rock"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:15:51.342373+00:00"
+  },
+  "2KsP6tYLJlTBvSUxnwlVWa": {
+    "artist_name": "Mike Posner",
+    "genre_tags": [
+      "pop",
+      "dance pop",
+      "electropop",
+      "indie pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:15:53.483694+00:00"
+  },
+  "50co4Is1HCEo8bhOyUWKpn": {
+    "artist_name": "Young Thug",
+    "genre_tags": [
+      "hip hop",
+      "trap",
+      "rap",
+      "atl hip hop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:15:55.449834+00:00"
+  },
+  "6V3F8MZrOKdT9fU686ybE9": {
+    "artist_name": "Mark Morrison",
+    "genre_tags": [
+      "r&b",
+      "soul",
+      "pop",
+      "new jack swing"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:15:57.240221+00:00"
+  },
+  "6USv9qhCn6zfxlBQIYJ9qs": {
+    "artist_name": "Dominic Fike",
+    "genre_tags": [
+      "pop",
+      "indie pop",
+      "alternative r&b",
+      "bedroom pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:15:58.928382+00:00"
+  },
+  "4yiQZ8tQPux8cPriYMWUFP": {
+    "artist_name": "Gwen Stefani",
+    "genre_tags": [
+      "pop",
+      "dance pop",
+      "pop rock"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:16:03.188977+00:00"
+  },
+  "16oZKvXb6WkQlVAjwo2Wbg": {
+    "artist_name": "The Lumineers",
+    "genre_tags": [
+      "folk rock",
+      "indie folk",
+      "americana",
+      "folk pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:16:04.678916+00:00"
+  },
+  "536BYVgOnRky0xjsPT96zl": {
+    "artist_name": "Two Door Cinema Club",
+    "genre_tags": [
+      "indie pop",
+      "indie rock",
+      "alternative rock",
+      "dance rock"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:16:06.585800+00:00"
+  },
+  "7tjbDPvrdvDshcpEMXKRVb": {
+    "artist_name": "Gerry Rafferty",
+    "genre_tags": [
+      "soft rock",
+      "classic rock",
+      "pop rock",
+      "singer-songwriter"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:16:08.343755+00:00"
+  },
+  "0Cs47vvRsPgEfliBU9KDiB": {
+    "artist_name": "D.O.D",
+    "genre_tags": [
+      "edm",
+      "electro house",
+      "big room house",
+      "dance pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:16:10.753603+00:00"
+  },
+  "4S9LNSZusH3XflT3g32bqB": {
+    "artist_name": "Carla Monroe",
+    "genre_tags": [
+      "indie pop",
+      "dream pop",
+      "alternative"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:16:12.575989+00:00"
+  },
+  "1HY2Jd0NmPuamShAr6KMms": {
+    "artist_name": "Lady Gaga",
+    "genre_tags": [
+      "pop",
+      "dance pop",
+      "electropop",
+      "art pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:16:14.186904+00:00"
+  },
+  "6B6L5NF8BSmY76RUdtZmu2": {
+    "artist_name": "Asentrix",
+    "genre_tags": [
+      "hardstyle",
+      "edm",
+      "electronic"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:16:15.924875+00:00"
+  },
+  "7JP8tEVrVknJlA3isvkQjz": {
+    "artist_name": "Shankz",
+    "genre_tags": [
+      "hip hop",
+      "rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:16:17.463522+00:00"
+  },
+  "0EyhkwP3UnwGFBy6xwKjSy": {
+    "artist_name": "EsDeeKid",
+    "genre_tags": [
+      "hip hop",
+      "underground hip hop",
+      "rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:16:19.856563+00:00"
+  },
+  "4sY0lTSkfDMMt27cVvFT6o": {
+    "artist_name": "Rico Ace",
+    "genre_tags": [
+      "uk hip hop",
+      "rap",
+      "grime"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:16:21.435419+00:00"
+  },
+  "40ZNYROS4zLfyyBSs2PGe2": {
+    "artist_name": "Zach Bryan",
+    "genre_tags": [
+      "country",
+      "folk country",
+      "americana",
+      "singer-songwriter"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:16:23.478884+00:00"
+  },
+  "718COspgdWOnwOFpJHRZHS": {
+    "artist_name": "Luke Combs",
+    "genre_tags": [
+      "country",
+      "contemporary country",
+      "country pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:16:25.262724+00:00"
+  },
+  "26opZSJcXshCmCwxgZQmBc": {
+    "artist_name": "Whiskey Myers",
+    "genre_tags": [
+      "country rock",
+      "southern rock",
+      "outlaw country",
+      "red dirt"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:16:28.459317+00:00"
+  },
+  "3444S3C4U9Ts86BnCtSPRV": {
+    "artist_name": "Treaty Oak Revival",
+    "genre_tags": [
+      "country",
+      "americana",
+      "folk rock",
+      "country rock"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:32:47.154659+00:00"
+  },
+  "6t1gpxYbY8OlLA7D2RiikQ": {
+    "artist_name": "Loud Luxury",
+    "genre_tags": [
+      "edm",
+      "dance pop",
+      "house",
+      "electro house"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:32:48.964663+00:00"
+  },
+  "5uEeqYFuIChoWKy34jp8xE": {
+    "artist_name": "Brando",
+    "genre_tags": [
+      "pop",
+      "r&b",
+      "indie pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:32:51.436098+00:00"
+  },
+  "4ytkhMSAnrDP8XzRNlw9FS": {
+    "artist_name": "Vince Guaraldi Trio",
+    "genre_tags": [
+      "jazz",
+      "piano jazz",
+      "cool jazz",
+      "easy listening"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:32:53.073780+00:00"
+  },
+  "6Bwo8WbpyBecVCrrKcAtuH": {
+    "artist_name": "Bread Beatz",
+    "genre_tags": [
+      "dance pop",
+      "edm",
+      "electro pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:32:54.669305+00:00"
+  },
+  "7A3r3evEOAHQHtdumIMG8M": {
+    "artist_name": "Newmagick",
+    "genre_tags": [
+      "dance pop",
+      "edm",
+      "electropop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:32:56.310446+00:00"
+  },
+  "1bs7HoMkSyQwcobCpE9KpN": {
+    "artist_name": "The Mamas & The Papas",
+    "genre_tags": [
+      "folk rock",
+      "pop",
+      "sunshine pop",
+      "classic rock"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:32:58.009244+00:00"
+  },
+  "6vbY3hOaCAhC7VjucswgdS": {
+    "artist_name": "Twista",
+    "genre_tags": [
+      "hip hop",
+      "rap",
+      "chicago rap",
+      "midwest hip hop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:32:59.723645+00:00"
+  },
+  "5K4W6rqBFWDnAN6FQUkS6x": {
+    "artist_name": "Kanye West",
+    "genre_tags": [
+      "hip hop",
+      "rap",
+      "west coast rap",
+      "pop rap",
+      "chicago rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:33:01.627934+00:00"
+  },
+  "7LnaAXbDVIL75IVPnndf7w": {
+    "artist_name": "Jamie Foxx",
+    "genre_tags": [
+      "r&b",
+      "soul",
+      "pop",
+      "hip hop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:33:03.359246+00:00"
+  },
+  "7FY5V3XMwlNBPitEjXowHQ": {
+    "artist_name": "Darius Rucker",
+    "genre_tags": [
+      "country",
+      "country pop",
+      "southern rock"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:33:04.938861+00:00"
+  },
+  "220xv2aB3dsGxaJI1gGs7l": {
+    "artist_name": "Hotboii",
+    "genre_tags": [
+      "hip hop",
+      "rap",
+      "trap",
+      "melodic rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:33:06.528691+00:00"
+  },
+  "2IvkS5MXK0vPGnwyJsrEyV": {
+    "artist_name": "Eric Church",
+    "genre_tags": [
+      "country",
+      "country rock",
+      "outlaw country",
+      "americana"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:33:08.453228+00:00"
+  },
+  "6Xb4ezwoAQC4516kI89nWz": {
+    "artist_name": "Imogen Heap",
+    "genre_tags": [
+      "art pop",
+      "electropop",
+      "indie pop",
+      "chamber pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:33:10.332919+00:00"
+  },
+  "4dwdTW1Lfiq0cM8nBAqIIz": {
+    "artist_name": "Of Monsters and Men",
+    "genre_tags": [
+      "indie pop",
+      "folk pop",
+      "indie folk",
+      "chamber pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:33:12.592963+00:00"
+  },
+  "4j96cMcT8GRi11qbvo1cLQ": {
+    "artist_name": "Michael Marcagi",
+    "genre_tags": [
+      "indie pop",
+      "folk pop",
+      "singer-songwriter"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:33:14.028752+00:00"
+  },
+  "43BxCL6t4c73BQnIJtry5v": {
+    "artist_name": "James Hype",
+    "genre_tags": [
+      "uk dance",
+      "house",
+      "edm",
+      "pop dance"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:33:15.763672+00:00"
+  },
+  "0czTwfZBBvlvlOiypvDvwe": {
+    "artist_name": "Sam Harper",
+    "genre_tags": [
+      "pop",
+      "singer-songwriter"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:33:17.251213+00:00"
+  },
+  "2biXipa3IRLZUOnXgtKmXc": {
+    "artist_name": "Bobby Harvey",
+    "genre_tags": [
+      "pop",
+      "dance pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:33:19.130683+00:00"
+  },
+  "7kNqXtgeIwFtelmRjWv205": {
+    "artist_name": "John Summit",
+    "genre_tags": [
+      "house",
+      "melodic house",
+      "tech house",
+      "edm"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:33:20.911244+00:00"
+  },
+  "0QaSiI5TLA4N7mcsdxShDO": {
+    "artist_name": "Sub Focus",
+    "genre_tags": [
+      "drum and bass",
+      "electronic",
+      "liquid funk",
+      "edm"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:33:22.933837+00:00"
+  },
+  "4dHGNdVhBxCJUyMk9dR727": {
+    "artist_name": "Julia Church",
+    "genre_tags": [
+      "indie pop",
+      "singer-songwriter",
+      "alternative pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:33:24.628433+00:00"
+  },
+  "2jl4qd6UbzeCmImT4nWbtA": {
+    "artist_name": "Nettspend",
+    "genre_tags": [
+      "rap",
+      "pluggnb",
+      "trap",
+      "underground hip hop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:33:26.516502+00:00"
+  },
+  "2oM7LMPFu882oC6jSwEqjd": {
+    "artist_name": "xaviersobased",
+    "genre_tags": [
+      "hip hop",
+      "rap",
+      "underground hip hop",
+      "trap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:33:28.155836+00:00"
+  },
+  "4LG4Bs1Gadht7TCrMytQUO": {
+    "artist_name": "The Shins",
+    "genre_tags": [
+      "indie pop",
+      "indie rock",
+      "lo-fi",
+      "chamber pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:33:31.741513+00:00"
+  },
+  "6kbR2eL4hecj3rFwGOsYsI": {
+    "artist_name": "BL3SS",
+    "genre_tags": [
+      "lo-fi beats",
+      "chillhop",
+      "indie pop",
+      "bedroom pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:33:33.888933+00:00"
+  },
+  "20rKUmFZsfv9GBXiv6R9d6": {
+    "artist_name": "CamrinWatsin",
+    "genre_tags": [
+      "lo-fi",
+      "indie r&b",
+      "chillhop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:33:35.631553+00:00"
+  },
+  "4yX6mpMyBGf9UfvBB8JJrc": {
+    "artist_name": "HAYLA",
+    "genre_tags": [
+      "dance pop",
+      "edm",
+      "electropop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:33:37.849980+00:00"
+  },
+  "540vIaP2JwjQb9dm3aArA4": {
+    "artist_name": "DJ Snake",
+    "genre_tags": [
+      "edm",
+      "electro house",
+      "trap",
+      "dance pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:33:39.528532+00:00"
+  },
+  "0CjWKoS55T7DOt0HJuwF1H": {
+    "artist_name": "Bipolar Sunshine",
+    "genre_tags": [
+      "indie pop",
+      "alternative r&b",
+      "dream pop",
+      "indie soul"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:33:41.505273+00:00"
+  },
+  "5fMUXHkw8R8eOP2RNVYEZX": {
+    "artist_name": "Diplo",
+    "genre_tags": [
+      "edm",
+      "electronic",
+      "dance pop",
+      "trap",
+      "moombahton"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:33:43.491855+00:00"
+  },
+  "39B7ChWwrWDs7zXlsu3MoP": {
+    "artist_name": "Sonny Fodera",
+    "genre_tags": [
+      "house",
+      "deep house",
+      "uk house",
+      "dance pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:33:45.152304+00:00"
+  },
+  "73jBynjsVtofjRpdpRAJGk": {
+    "artist_name": "Dimitri Vegas & Like Mike",
+    "genre_tags": [
+      "edm",
+      "big room house",
+      "electro house",
+      "progressive house"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:33:46.916855+00:00"
+  },
+  "2o5jDhtHVPhrJdv3cEQ99Z": {
+    "artist_name": "Ti\u00ebsto",
+    "genre_tags": [
+      "edm",
+      "electro house",
+      "big room house",
+      "dance pop",
+      "progressive house"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:33:48.845956+00:00"
+  },
+  "2mpeljBig2IXLXRAFO9AAs": {
+    "artist_name": "Dido",
+    "genre_tags": [
+      "pop",
+      "trip hop",
+      "soul",
+      "adult contemporary"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:33:50.436957+00:00"
+  },
+  "2rTo8KIkBTFjQS7VvaKYQ4": {
+    "artist_name": "W&W",
+    "genre_tags": [
+      "edm",
+      "electro house",
+      "big room house",
+      "progressive house"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:33:54.781274+00:00"
+  },
+  "2HkAI0YrEcgoR8QdaURqhO": {
+    "artist_name": "Dimitri Vegas",
+    "genre_tags": [
+      "edm",
+      "big room house",
+      "electro house",
+      "progressive house"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:33:57.036219+00:00"
+  },
+  "4pwXiI7Z5ZStkgKowZyoKi": {
+    "artist_name": "Like Mike",
+    "genre_tags": [
+      "electronic",
+      "edm",
+      "house",
+      "dance pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:33:58.720951+00:00"
+  },
+  "1moxjboGR7GNWYIMWsRjgG": {
+    "artist_name": "Florence + The Machine",
+    "genre_tags": [
+      "art pop",
+      "indie pop",
+      "baroque pop",
+      "alternative rock"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:34:00.486834+00:00"
+  },
+  "5p7f24Rk5HkUZsaS3BLG5F": {
+    "artist_name": "Hailee Steinfeld",
+    "genre_tags": [
+      "pop",
+      "electropop",
+      "dance pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:34:02.212897+00:00"
+  },
+  "4lDBihdpMlOalxy1jkUbPl": {
+    "artist_name": "Grey",
+    "genre_tags": [
+      "edm",
+      "electropop",
+      "dance pop",
+      "tropical house"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:34:04.606417+00:00"
+  },
+  "2qxJFvFYMEDqd7ui6kSAcq": {
+    "artist_name": "Zedd",
+    "genre_tags": [
+      "edm",
+      "electro house",
+      "pop dance",
+      "progressive house"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:34:07.111659+00:00"
+  },
+  "0a1gHP0HAqALbEyxaD5Ngn": {
+    "artist_name": "Rascal Flatts",
+    "genre_tags": [
+      "country",
+      "country pop",
+      "contemporary country"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:34:08.651542+00:00"
+  },
+  "4YLtscXsxbVgi031ovDDdh": {
+    "artist_name": "Chris Stapleton",
+    "genre_tags": [
+      "country",
+      "country rock",
+      "americana",
+      "blues"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:34:10.244856+00:00"
+  },
+  "2zoy9aYWHueNXCIqh2MStc": {
+    "artist_name": "Gravagerz",
+    "genre_tags": [
+      "electronic",
+      "edm",
+      "dance pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:34:12.178540+00:00"
+  },
+  "6jxGLrn1I14RIeRYodOpLN": {
+    "artist_name": "\u0141aszewo",
+    "genre_tags": [
+      "indie pop",
+      "bedroom pop",
+      "lo-fi"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:34:13.933898+00:00"
+  },
+  "4Uwx6qzRn0kA9sz6cCDpBO": {
+    "artist_name": "Tkandz",
+    "genre_tags": [
+      "hip hop",
+      "trap",
+      "rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:34:15.876439+00:00"
+  },
+  "1MVnyuEGQxpIwxOtlThiaL": {
+    "artist_name": "CXSPER",
+    "genre_tags": [
+      "hip hop",
+      "trap",
+      "rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:34:19.778190+00:00"
+  },
+  "4sTQVOfp9vEMCemLw50sbu": {
+    "artist_name": "Galantis",
+    "genre_tags": [
+      "edm",
+      "electropop",
+      "dance pop",
+      "house",
+      "tropical house"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:34:21.554600+00:00"
+  },
+  "0hEHa0pYQsqXmIMvO0j10J": {
+    "artist_name": "JULIAN",
+    "genre_tags": [
+      "pop",
+      "indie pop",
+      "electropop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:34:23.110992+00:00"
+  },
+  "5ySK6tR70ZunnmPEHCrCwF": {
+    "artist_name": "void",
+    "genre_tags": [
+      "hip hop",
+      "trap",
+      "rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:34:25.093936+00:00"
+  },
+  "0ODSN1pnpOWSYRIyF9X6z0": {
+    "artist_name": "LHBeats",
+    "genre_tags": [
+      "hip hop",
+      "trap",
+      "instrumental",
+      "beats"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:34:26.812626+00:00"
+  },
+  "1gPhS1zisyXr5dHTYZyiMe": {
+    "artist_name": "Kevin Gates",
+    "genre_tags": [
+      "hip hop",
+      "rap",
+      "southern hip hop",
+      "trap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:34:29.087112+00:00"
+  },
+  "5ndkK3dpZLKtBklKjxNQwT": {
+    "artist_name": "B.o.B",
+    "genre_tags": [
+      "hip hop",
+      "pop rap",
+      "southern hip hop",
+      "rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:34:30.994285+00:00"
+  },
+  "46SHBwWsqBkxI7EeeBEQG7": {
+    "artist_name": "Kodak Black",
+    "genre_tags": [
+      "hip hop",
+      "trap",
+      "southern hip hop",
+      "rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:34:33.730288+00:00"
+  },
+  "4DdkRBBYG6Yk9Ka8tdJ9BW": {
+    "artist_name": "Offset",
+    "genre_tags": [
+      "hip hop",
+      "trap",
+      "rap",
+      "atl hip hop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:34:35.703943+00:00"
+  },
+  "0Y5tJX1MQlPlqiwlOH1tJY": {
+    "artist_name": "Travis Scott",
+    "genre_tags": [
+      "hip hop",
+      "trap",
+      "rap",
+      "psychedelic trap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:34:37.527359+00:00"
+  },
+  "2aYJ5LAta2ScCdfLhKgZOY": {
+    "artist_name": "Cobra Starship",
+    "genre_tags": [
+      "pop punk",
+      "electropop",
+      "pop rock",
+      "dance pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:34:39.606275+00:00"
+  },
+  "3tB8VKd0rtEnc9x8l78ymo": {
+    "artist_name": "Sabi",
+    "genre_tags": [
+      "pop",
+      "dance pop",
+      "electropop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:34:41.276528+00:00"
+  },
+  "0ICav5bjbDMIrFMa4BGS1d": {
+    "artist_name": "BABY BOI",
+    "genre_tags": [
+      "hip hop",
+      "trap",
+      "rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:34:43.320580+00:00"
+  },
+  "26T6b8maqEVltcmE4kSDUl": {
+    "artist_name": "Corona",
+    "genre_tags": [
+      "eurodance",
+      "dance pop",
+      "euro house"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:34:45.063683+00:00"
+  },
+  "2vRfKzjQYJQd67X8x49MOh": {
+    "artist_name": "Real McCoy",
+    "genre_tags": [
+      "eurodance",
+      "dance pop",
+      "90s dance",
+      "pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:34:46.960894+00:00"
+  },
+  "67MNhiAICFY6Pwc2YxCO0K": {
+    "artist_name": "Elley Duh\u00e9",
+    "genre_tags": [
+      "pop",
+      "dance pop",
+      "electropop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:34:50.157193+00:00"
+  },
+  "0vqJkZ0RpLZixt3lTmD8vP": {
+    "artist_name": "Whethan",
+    "genre_tags": [
+      "edm",
+      "future bass",
+      "electropop",
+      "dance pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:34:52.980363+00:00"
+  },
+  "5Kmr0b3ip8g9P2i0dLTC3Z": {
+    "artist_name": "Disco Lines",
+    "genre_tags": [
+      "electro house",
+      "bass house",
+      "edm",
+      "dance pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:34:54.992608+00:00"
+  },
+  "0NIIxcxNHmOoyBx03SfTCD": {
+    "artist_name": "Tinashe",
+    "genre_tags": [
+      "r&b",
+      "pop",
+      "alternative r&b",
+      "dance pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:34:56.860073+00:00"
+  },
+  "5f7VJjfbwm532GiveGC0ZK": {
+    "artist_name": "Lil Baby",
+    "genre_tags": [
+      "hip hop",
+      "trap",
+      "rap",
+      "melodic rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:34:58.409252+00:00"
+  },
+  "5yPzzu25VzEk8qrGTLIrE1": {
+    "artist_name": "Young Nudy",
+    "genre_tags": [
+      "hip hop",
+      "trap",
+      "rap",
+      "southern hip hop",
+      "atlanta hip hop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:35:00.100026+00:00"
+  },
+  "55Aa2cqylxrFIXC767Z865": {
+    "artist_name": "Lil Wayne",
+    "genre_tags": [
+      "hip hop",
+      "rap",
+      "trap",
+      "southern hip hop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:35:01.677644+00:00"
+  },
+  "3r3Rkuc4jmZHXgchgaXwnv": {
+    "artist_name": "Suzi",
+    "genre_tags": [
+      "r&b",
+      "pop",
+      "hip hop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:35:03.357184+00:00"
+  },
+  "6PXS4YHDkKvl1wkIl4V8DL": {
+    "artist_name": "Fetty Wap",
+    "genre_tags": [
+      "hip hop",
+      "trap",
+      "pop rap",
+      "r&b"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:35:06.156625+00:00"
+  },
+  "74XFHRwlV6OrjEM0A2NCMF": {
+    "artist_name": "Paramore",
+    "genre_tags": [
+      "pop punk",
+      "alternative rock",
+      "rock",
+      "emo"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:35:07.672014+00:00"
+  },
+  "2ZRQcIgzPCVaT9XKhXZIzh": {
+    "artist_name": "Gryffin",
+    "genre_tags": [
+      "electropop",
+      "edm",
+      "dance pop",
+      "indie electronic",
+      "future bass"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:35:09.594827+00:00"
+  },
+  "4GK74dyUdNHHeQv4bQOpZi": {
+    "artist_name": "Unjaps",
+    "genre_tags": [
+      "hip hop",
+      "trap",
+      "underground hip hop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:35:11.072391+00:00"
+  },
+  "72NhFAGG5Pt91VbheJeEPG": {
+    "artist_name": "2hollis",
+    "genre_tags": [
+      "bedroom pop",
+      "indie pop",
+      "lo-fi",
+      "alt pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:35:13.734571+00:00"
+  },
+  "4QsDoxai6urbmrML19OYa3": {
+    "artist_name": "rommulas",
+    "genre_tags": [
+      "indie pop",
+      "lo-fi"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:35:15.447657+00:00"
+  },
+  "4poYOxVqlpDTelhhiJcSrW": {
+    "artist_name": "Mechatok",
+    "genre_tags": [
+      "electronic",
+      "club",
+      "experimental",
+      "pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:35:16.796018+00:00"
+  },
+  "6hG0VsXXlD10l60TqiIHIX": {
+    "artist_name": "Ecco2k",
+    "genre_tags": [
+      "hyperpop",
+      "experimental pop",
+      "cloud rap",
+      "art pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:35:18.576079+00:00"
+  },
+  "2xvtxDNInKDV4AvGmjw6d1": {
+    "artist_name": "Bladee",
+    "genre_tags": [
+      "cloud rap",
+      "experimental hip hop",
+      "drain",
+      "hyperpop",
+      "swedish hip hop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:35:20.393797+00:00"
+  },
+  "1sBkRIssrMs1AbVkOJbc7a": {
+    "artist_name": "Rick Ross",
+    "genre_tags": [
+      "hip hop",
+      "rap",
+      "southern hip hop",
+      "trap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:35:21.822760+00:00"
+  },
+  "6vXTefBL93Dj5IqAWq6OTv": {
+    "artist_name": "French Montana",
+    "genre_tags": [
+      "hip hop",
+      "rap",
+      "east coast hip hop",
+      "trap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:35:23.662524+00:00"
+  },
+  "3KuLo66B73btyQpdXlkqFx": {
+    "artist_name": "Speaker Knockerz",
+    "genre_tags": [
+      "hip hop",
+      "trap",
+      "south carolina hip hop",
+      "rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:35:25.916985+00:00"
+  },
+  "76raIy8boaM9sf9gMGXGJ5": {
+    "artist_name": "Lil Texas",
+    "genre_tags": [
+      "hard dance",
+      "hardstyle",
+      "edm",
+      "electronic"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:35:27.493938+00:00"
+  },
+  "1Wnfj5qZsp8nPsGBBRRa4W": {
+    "artist_name": "Monty",
+    "genre_tags": [
+      "hip hop",
+      "rap",
+      "trap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:35:29.192417+00:00"
+  },
+  "401CMJmFM4bqpbSzkCAeyE": {
+    "artist_name": "Sviral.",
+    "genre_tags": [
+      "hoodtrap",
+      "trap",
+      "hip hop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:35:31.159281+00:00"
+  },
+  "0eDvMgVFoNV3TpwtrVCoTj": {
+    "artist_name": "Pop Smoke",
+    "genre_tags": [
+      "hip hop",
+      "brooklyn drill",
+      "rap",
+      "trap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:35:32.970055+00:00"
+  },
+  "5ZS223C6JyBfXasXxrRqOk": {
+    "artist_name": "Jhen\u00e9 Aiko",
+    "genre_tags": [
+      "r&b",
+      "neo soul",
+      "alternative r&b",
+      "indie r&b"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:35:34.887593+00:00"
+  },
+  "1zNqQNIdeOUZHb8zbZRFMX": {
+    "artist_name": "Swae Lee",
+    "genre_tags": [
+      "hip hop",
+      "trap",
+      "r&b",
+      "pop rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:35:36.700909+00:00"
+  },
+  "699OTQXzgjhIYAHMy9RyPD": {
+    "artist_name": "Playboi Carti",
+    "genre_tags": [
+      "rap",
+      "trap",
+      "hip hop",
+      "melodic rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:35:38.513677+00:00"
+  },
+  "15iVAtD3s3FsQR4w1v6M0P": {
+    "artist_name": "Chief Keef",
+    "genre_tags": [
+      "hip hop",
+      "rap",
+      "chicago rap",
+      "drill"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:35:40.084180+00:00"
+  },
+  "5KNNVgR6LBIABRIomyCwKJ": {
+    "artist_name": "Dermot Kennedy",
+    "genre_tags": [
+      "irish singer-songwriter",
+      "indie folk",
+      "pop",
+      "folk pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:35:41.740189+00:00"
+  },
+  "5sK8BsvyDl4TFA6KaBf8or": {
+    "artist_name": "Charly Black",
+    "genre_tags": [
+      "dancehall",
+      "reggae",
+      "caribbean pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:35:43.277853+00:00"
+  },
+  "2jw70GZXlAI8QzWeY2bgRc": {
+    "artist_name": "Nelly Furtado",
+    "genre_tags": [
+      "pop",
+      "dance pop",
+      "r&b",
+      "canadian pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:35:45.022559+00:00"
+  },
+  "5Y5TRrQiqgUO4S36tzjIRZ": {
+    "artist_name": "Timbaland",
+    "genre_tags": [
+      "hip hop",
+      "r&b",
+      "pop rap",
+      "urban contemporary"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:35:46.889181+00:00"
+  },
+  "3ScY9CQxNLQei8Umvpx5g6": {
+    "artist_name": "Fat Joe",
+    "genre_tags": [
+      "hip hop",
+      "rap",
+      "east coast hip hop",
+      "latin hip hop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:35:48.751107+00:00"
+  },
+  "1J2VVASYAamtQ3Bt8wGgA6": {
+    "artist_name": "Ja Rule",
+    "genre_tags": [
+      "hip hop",
+      "rap",
+      "r&b",
+      "east coast hip hop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:35:51.114662+00:00"
+  },
+  "5rkVyNGXEgeUqKkB5ccK83": {
+    "artist_name": "Ashanti",
+    "genre_tags": [
+      "r&b",
+      "hip hop",
+      "pop",
+      "urban contemporary"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:35:53.983245+00:00"
+  },
+  "23LbwefIODbyGdRbAz3urj": {
+    "artist_name": "Yung Joc",
+    "genre_tags": [
+      "hip hop",
+      "trap",
+      "southern hip hop",
+      "crunk"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:35:56.260425+00:00"
+  },
+  "6vWDO969PvNqNYHIOW5v0m": {
+    "artist_name": "Beyonc\u00e9",
+    "genre_tags": [
+      "r&b",
+      "pop",
+      "hip hop",
+      "dance pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:35:58.068011+00:00"
+  },
+  "3Isy6kedDrgPYoTS1dazA9": {
+    "artist_name": "Sean Paul",
+    "genre_tags": [
+      "dancehall",
+      "reggae fusion",
+      "pop",
+      "hip hop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:35:59.683222+00:00"
+  },
+  "2nkKVaAGmejQ86cx0a49KL": {
+    "artist_name": "DJ R'AN",
+    "genre_tags": [
+      "latin",
+      "reggaeton",
+      "tropical",
+      "dance pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:36:01.746614+00:00"
+  },
+  "4ueh4hmRvt62k4BgP8dIS0": {
+    "artist_name": "Ad\u00e8le Castillon",
+    "genre_tags": [
+      "french pop",
+      "chanson",
+      "indie pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:36:04.322216+00:00"
+  },
+  "3rp4f58JlRHkk8hpdLCer1": {
+    "artist_name": "Videoclub",
+    "genre_tags": [
+      "french indie pop",
+      "synth pop",
+      "electropop",
+      "chanson"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:36:06.765369+00:00"
+  },
+  "6UE7nl9mha6s8z0wFQFIZ2": {
+    "artist_name": "Robyn",
+    "genre_tags": [
+      "dance pop",
+      "electropop",
+      "indie pop",
+      "synth-pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:36:11.284912+00:00"
+  },
+  "4Ga1P7PMIsmqEZqhYZQgDo": {
+    "artist_name": "Lil Tecca",
+    "genre_tags": [
+      "rap",
+      "trap",
+      "melodic rap",
+      "hip hop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:36:13.070893+00:00"
+  },
+  "0EJuyJ5dVMsbpBoMMthmon": {
+    "artist_name": "Snow Strippers Archive",
+    "genre_tags": [
+      "hyperpop",
+      "emo rap",
+      "alternative r&b",
+      "electropop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:36:14.900655+00:00"
+  },
+  "687cZJR45JO7jhk1LHIbgq": {
+    "artist_name": "Tems",
+    "genre_tags": [
+      "afrobeats",
+      "afropop",
+      "r&b",
+      "soul"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:36:18.007556+00:00"
+  },
+  "2R21vXR83lH98kGeO99Y66": {
+    "artist_name": "Anuel AA",
+    "genre_tags": [
+      "reggaeton",
+      "latin trap",
+      "urbano latino",
+      "trap latino"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:36:19.908578+00:00"
+  },
+  "4VMYDCV2IEDYJArk749S6m": {
+    "artist_name": "Daddy Yankee",
+    "genre_tags": [
+      "reggaeton",
+      "latin pop",
+      "urban latino",
+      "latin hip hop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:36:22.532809+00:00"
+  },
+  "21451j1KhjAiaYKflxBjr1": {
+    "artist_name": "Zion & Lennox",
+    "genre_tags": [
+      "reggaeton",
+      "latin pop",
+      "urbano latino",
+      "trap latino"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:36:24.504381+00:00"
+  },
+  "329e4yvIujISKGKz1BZZbO": {
+    "artist_name": "Farruko",
+    "genre_tags": [
+      "reggaeton",
+      "latin pop",
+      "trap latino",
+      "urbano latino"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:36:26.801354+00:00"
+  },
+  "3E6xrwgnVfYCrCs0ePERDz": {
+    "artist_name": "Wisin",
+    "genre_tags": [
+      "reggaeton",
+      "latin pop",
+      "urban latino",
+      "trap latino"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:36:28.692209+00:00"
+  },
+  "0fgtHVpOPfXb07S8Jx443z": {
+    "artist_name": "Player",
+    "genre_tags": [
+      "soft rock",
+      "classic rock",
+      "yacht rock",
+      "adult contemporary"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:36:34.923240+00:00"
+  },
+  "4Gso3d4CscCijv0lmajZWs": {
+    "artist_name": "Don Toliver",
+    "genre_tags": [
+      "hip hop",
+      "trap",
+      "r&b",
+      "rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:36:36.639247+00:00"
+  },
+  "6CxZzQFUTM6AzgluGwtq5w": {
+    "artist_name": "Charlie Wilson",
+    "genre_tags": [
+      "r&b",
+      "soul",
+      "funk",
+      "urban contemporary"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:36:38.314998+00:00"
+  },
+  "2R0CFyeMDiRbfkhkIMbyl1": {
+    "artist_name": "Cash Cobain",
+    "genre_tags": [
+      "hip hop",
+      "rap",
+      "ny drill",
+      "pop rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:36:40.059963+00:00"
+  },
+  "67FB4n52MgexGQIG8s0yUH": {
+    "artist_name": "Lola Young",
+    "genre_tags": [
+      "uk soul",
+      "pop",
+      "r&b",
+      "indie soul"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:36:41.700962+00:00"
+  },
+  "4oUHIQIBe0LHzYfvXNW4QM": {
+    "artist_name": "Morgan Wallen",
+    "genre_tags": [
+      "country",
+      "country pop",
+      "contemporary country",
+      "bro-country"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:36:43.465948+00:00"
+  },
+  "45dkTj5sMRSjrmBSBeiHym": {
+    "artist_name": "Tate McRae",
+    "genre_tags": [
+      "pop",
+      "teen pop",
+      "electropop",
+      "dance pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:36:45.143560+00:00"
+  },
+  "1Cs0zKBU1kc0i8ypK3B9ai": {
+    "artist_name": "David Guetta",
+    "genre_tags": [
+      "edm",
+      "electro house",
+      "dance pop",
+      "pop dance"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:36:46.956114+00:00"
+  },
+  "21E3waRsmPlU7jZsS13rcj": {
+    "artist_name": "Ne-Yo",
+    "genre_tags": [
+      "r&b",
+      "pop",
+      "neo soul",
+      "dance pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:36:48.662719+00:00"
+  },
+  "23zg3TcAtWQy7J6upgbUnj": {
+    "artist_name": "USHER",
+    "genre_tags": [
+      "r&b",
+      "pop",
+      "dance pop",
+      "urban contemporary"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:36:50.707312+00:00"
+  },
+  "2HPaUgqeutzr3jx5a9WyDV": {
+    "artist_name": "PARTYNEXTDOOR",
+    "genre_tags": [
+      "canadian contemporary r&b",
+      "r&b",
+      "pop r&b",
+      "afrobeats"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:36:52.552910+00:00"
+  },
+  "2jku7tDXc6XoB6MO2hFuqg": {
+    "artist_name": "Tory Lanez",
+    "genre_tags": [
+      "canadian hip hop",
+      "r&b",
+      "pop rap",
+      "trap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:36:54.497995+00:00"
+  },
+  "7ltDVBr6mKbRvohxheJ9h1": {
+    "artist_name": "ROSAL\u00cdA",
+    "genre_tags": [
+      "latin pop",
+      "flamenco",
+      "urbano latino",
+      "pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:36:56.479840+00:00"
+  },
+  "1i8SpTcr7yvPOmcqrbnVXY": {
+    "artist_name": "Ozuna",
+    "genre_tags": [
+      "reggaeton",
+      "latin pop",
+      "trap latino",
+      "urbano latino"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:36:59.416369+00:00"
+  },
+  "3KNIG74xSTc3dj0TRy7pGX": {
+    "artist_name": "Yung Bleu",
+    "genre_tags": [
+      "hip hop",
+      "r&b",
+      "trap soul",
+      "melodic rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:37:01.136550+00:00"
+  },
+  "6BH1xcDkwbbyrLMUKECsW1": {
+    "artist_name": "Toosii",
+    "genre_tags": [
+      "hip hop",
+      "rap",
+      "melodic rap",
+      "r&b"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:37:03.463029+00:00"
+  },
+  "3gBZUcNeVumkeeJ19CY2sX": {
+    "artist_name": "Ken Carson",
+    "genre_tags": [
+      "rap",
+      "pluggnb",
+      "trap",
+      "hip hop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:37:05.563875+00:00"
+  },
+  "360IAlyVv4PCEVjgyMZrxK": {
+    "artist_name": "Miguel",
+    "genre_tags": [
+      "r&b",
+      "neo soul",
+      "pop r&b",
+      "contemporary r&b"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:37:07.164916+00:00"
+  },
+  "2auikkNYqigWStoHWK1Grq": {
+    "artist_name": "John Martin",
+    "genre_tags": [
+      "edm",
+      "dance pop",
+      "electro house",
+      "pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:37:08.866714+00:00"
+  },
+  "1HPW4jeRjXBFRoUnSvBzoD": {
+    "artist_name": "Destroy Lonely",
+    "genre_tags": [
+      "rap",
+      "hip hop",
+      "trap",
+      "pluggnb"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:37:10.639234+00:00"
+  },
+  "32ENZVmItiETXMCYfM1bbS": {
+    "artist_name": "noturgf",
+    "genre_tags": [
+      "sad rap",
+      "emo rap",
+      "slowed and reverb"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:37:12.718197+00:00"
+  },
+  "7kk9ucvRJim0NMM89Lml2Y": {
+    "artist_name": "MXZI",
+    "genre_tags": [
+      "funk carioca",
+      "brazilian bass",
+      "slowed and reverb"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:37:14.478662+00:00"
+  },
+  "7CvTknweLr9feJtRGrpDBy": {
+    "artist_name": "FloyyMenor",
+    "genre_tags": [
+      "latin pop",
+      "reggaeton",
+      "trap latino",
+      "urbano latino"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:37:16.829550+00:00"
+  },
+  "0C8ZW7ezQVs4URX5aX7Kqx": {
+    "artist_name": "Selena Gomez",
+    "genre_tags": [
+      "pop",
+      "dance pop",
+      "electropop",
+      "teen pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:37:18.973598+00:00"
+  },
+  "64KEffDW9EtZ1y2vBYgq8T": {
+    "artist_name": "Marshmello",
+    "genre_tags": [
+      "edm",
+      "electro house",
+      "future bass",
+      "pop dance",
+      "trap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:37:20.719627+00:00"
+  },
+  "3oSJ7TBVCWMDMiYjXNiCKE": {
+    "artist_name": "Kane Brown",
+    "genre_tags": [
+      "country",
+      "country pop",
+      "pop country"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:37:22.404926+00:00"
+  },
+  "6DgP9otnZw5z6daOntINxp": {
+    "artist_name": "Joel Corry",
+    "genre_tags": [
+      "dance pop",
+      "uk dance",
+      "edm",
+      "house"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:37:24.172204+00:00"
+  },
+  "4HgF4KnohByNElYid7iCNb": {
+    "artist_name": "Bobby V.",
+    "genre_tags": [
+      "r&b",
+      "soul",
+      "contemporary r&b",
+      "urban contemporary"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:37:25.840949+00:00"
+  },
+  "2zJoKYyLmhvsq3ORbXE7xF": {
+    "artist_name": "Kidd Kidd",
+    "genre_tags": [
+      "hip hop",
+      "rap",
+      "southern hip hop",
+      "trap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:37:27.285948+00:00"
+  },
+  "5H4yInM5zmHqpKIoMNAx4r": {
+    "artist_name": "Central Cee",
+    "genre_tags": [
+      "uk rap",
+      "uk drill",
+      "hip hop",
+      "trap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:37:28.987027+00:00"
+  },
+  "3hcs9uc56yIGFCSy9leWe7": {
+    "artist_name": "Lil Durk",
+    "genre_tags": [
+      "hip hop",
+      "trap",
+      "rap",
+      "chicago rap",
+      "drill"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:37:30.850220+00:00"
+  },
+  "15UsOTVnJzReFVN1VCnxy4": {
+    "artist_name": "XXXTENTACION",
+    "genre_tags": [
+      "emo rap",
+      "hip hop",
+      "trap",
+      "alternative r&b"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:37:32.453446+00:00"
+  },
+  "1ao4XlZGazbxbP6V3k4SnY": {
+    "artist_name": "Girlfriend",
+    "genre_tags": [
+      "r&b",
+      "pop",
+      "hip hop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:37:34.097331+00:00"
+  },
+  "0ShmUyGC785pMDaRdP5Sap": {
+    "artist_name": "Bay Swag",
+    "genre_tags": [
+      "hip hop",
+      "bay area hip hop",
+      "rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:37:35.880037+00:00"
+  },
+  "3ebS2RuCq8QeLyndUDmgB5": {
+    "artist_name": "WizTheMc",
+    "genre_tags": [
+      "hip hop",
+      "rap",
+      "underground hip hop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:37:37.630406+00:00"
+  },
+  "2OFij1ppCwYFCOTq7vzafi": {
+    "artist_name": "bees & honey",
+    "genre_tags": [
+      "indie pop",
+      "folk pop",
+      "singer-songwriter"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:37:39.384199+00:00"
+  },
+  "23hzc59PkIUau13dqXx5Ef": {
+    "artist_name": "ian",
+    "genre_tags": [
+      "indie pop",
+      "lo-fi",
+      "bedroom pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:37:40.863833+00:00"
+  },
+  "5IcR3N7QB1j6KBL8eImZ8m": {
+    "artist_name": "ScHoolboy Q",
+    "genre_tags": [
+      "hip hop",
+      "west coast rap",
+      "gangster rap",
+      "rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:37:42.595368+00:00"
+  },
+  "3MHaV05u0io8fQbZ2XPtlC": {
+    "artist_name": "Prince Royce",
+    "genre_tags": [
+      "bachata",
+      "latin pop",
+      "tropical",
+      "reggaeton"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:37:44.459476+00:00"
+  },
+  "1URnnhqYAYcrqrcwql10ft": {
+    "artist_name": "21 Savage",
+    "genre_tags": [
+      "hip hop",
+      "trap",
+      "rap",
+      "atl hip hop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:37:46.213804+00:00"
+  },
+  "4sCKpwwEsgReZxjtKFm2A0": {
+    "artist_name": "Tucker Wetmore",
+    "genre_tags": [
+      "country",
+      "country pop",
+      "contemporary country"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:37:47.839814+00:00"
+  },
+  "3win9vGIxFfBRag9S63wwf": {
+    "artist_name": "Bailey Zimmerman",
+    "genre_tags": [
+      "country",
+      "country pop",
+      "pop country"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:37:49.721034+00:00"
+  },
+  "1GLtl8uqKmnyCWxHmw9tL4": {
+    "artist_name": "The Kooks",
+    "genre_tags": [
+      "indie rock",
+      "indie pop",
+      "britpop",
+      "alternative rock"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:37:51.230422+00:00"
+  },
+  "4O15NlyKLIASxsJ0PrXPfz": {
+    "artist_name": "Lil Uzi Vert",
+    "genre_tags": [
+      "rap",
+      "hip hop",
+      "trap",
+      "emo rap",
+      "pluggnb"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:37:53.173973+00:00"
+  },
+  "0M2CO5ijP35MDhNwvpgxTV": {
+    "artist_name": "sped up nightcore",
+    "genre_tags": [
+      "sped up",
+      "nightcore",
+      "pluggnb",
+      "hyperpop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:37:54.922553+00:00"
+  },
+  "0wH3O1Z1MJXYrl2BVENPD4": {
+    "artist_name": "ARIZONATEARS",
+    "genre_tags": [
+      "pluggnb",
+      "rage rap",
+      "trap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:37:57.585167+00:00"
+  },
+  "7hJcb9fa4alzcOq3EaNPoG": {
+    "artist_name": "Snoop Dogg",
+    "genre_tags": [
+      "hip hop",
+      "west coast rap",
+      "gangsta rap",
+      "rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:37:59.216673+00:00"
+  },
+  "0uj6QiPsPfK8ywLC7uwBE1": {
+    "artist_name": "OsamaSon",
+    "genre_tags": [
+      "rap",
+      "hip hop",
+      "underground hip hop",
+      "cloud rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:38:00.954998+00:00"
+  },
+  "26T4yOaOoFJvUvxR87Y9HO": {
+    "artist_name": "Bethel Music",
+    "genre_tags": [
+      "ccm",
+      "christian music",
+      "worship",
+      "contemporary christian"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:38:02.802024+00:00"
+  },
+  "0cuW2lF0YWb9VUyHOnvnsO": {
+    "artist_name": "Jenn Johnson",
+    "genre_tags": [
+      "ccm",
+      "christian music",
+      "worship"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:38:05.062034+00:00"
+  },
+  "0p4nmQO2msCgU4IF37Wi3j": {
+    "artist_name": "Avril Lavigne",
+    "genre_tags": [
+      "pop punk",
+      "pop rock",
+      "punk pop",
+      "canadian pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:38:07.002199+00:00"
+  },
+  "00FQb4jTyendYWaN8pK0wa": {
+    "artist_name": "Lana Del Rey",
+    "genre_tags": [
+      "indie pop",
+      "dream pop",
+      "art pop",
+      "sadcore"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:38:08.989396+00:00"
+  },
+  "7tYKF4w9nC0nq9CsPZTHyP": {
+    "artist_name": "SZA",
+    "genre_tags": [
+      "r&b",
+      "pop",
+      "neo soul",
+      "hip hop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:38:10.994865+00:00"
+  },
+  "25uiPmTg16RbhZWAqwLBy5": {
+    "artist_name": "Charli xcx",
+    "genre_tags": [
+      "pop",
+      "electropop",
+      "hyperpop",
+      "dance pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:38:12.658495+00:00"
+  },
+  "3ZJJ0fZworhh3TpNDraEC8": {
+    "artist_name": "solaraa",
+    "genre_tags": [
+      "indie pop",
+      "dream pop",
+      "electropop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:38:14.560531+00:00"
+  },
+  "7uzyQKytw1Mqzld5dYGsrT": {
+    "artist_name": "932sounds",
+    "genre_tags": [
+      "hip hop",
+      "trap",
+      "mashup"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:38:16.219174+00:00"
+  },
+  "0PFtn5NtBbbUNbU9EAmIWF": {
+    "artist_name": "TOTO",
+    "genre_tags": [
+      "classic rock",
+      "soft rock",
+      "pop rock",
+      "arena rock"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:38:17.783101+00:00"
+  },
+  "7FNnA9vBm6EKceENgCGRMb": {
+    "artist_name": "Anitta",
+    "genre_tags": [
+      "latin pop",
+      "funk carioca",
+      "reggaeton",
+      "brazilian pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:38:20.037473+00:00"
+  },
+  "1ZwdS5xdxEREPySFridCfh": {
+    "artist_name": "2Pac",
+    "genre_tags": [
+      "hip hop",
+      "west coast rap",
+      "gangsta rap",
+      "rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:38:21.951942+00:00"
+  },
+  "2jp3Fk52x0HbymU0lNYbSC": {
+    "artist_name": "Outlawz",
+    "genre_tags": [
+      "hip hop",
+      "west coast rap",
+      "gangsta rap",
+      "rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:38:23.561484+00:00"
+  },
+  "5ILrArfIV0tMURcHJN8Q07": {
+    "artist_name": "Vanessa Carlton",
+    "genre_tags": [
+      "pop",
+      "singer-songwriter",
+      "indie pop",
+      "piano pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:38:25.599749+00:00"
+  },
+  "3q7HBObVc0L8jNeTe5Gofh": {
+    "artist_name": "50 Cent",
+    "genre_tags": [
+      "hip hop",
+      "rap",
+      "east coast hip hop",
+      "gangsta rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:38:27.480185+00:00"
+  },
+  "6Ff53KvcvAj5U7Z1vojB5o": {
+    "artist_name": "*NSYNC",
+    "genre_tags": [
+      "pop",
+      "dance pop",
+      "boy band",
+      "teen pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:38:29.015517+00:00"
+  },
+  "4TH4BHy0LdBi3dpBW4P2UX": {
+    "artist_name": "R. City",
+    "genre_tags": [
+      "pop",
+      "r&b",
+      "dancehall",
+      "tropical house"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:38:30.851934+00:00"
+  },
+  "4bYPcJP5jwMhSivRcqie2n": {
+    "artist_name": "Adam Levine",
+    "genre_tags": [
+      "pop",
+      "pop rock",
+      "r&b"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:38:32.601257+00:00"
+  },
+  "1DTZRmlVZBxx2wRQBtx6yi": {
+    "artist_name": "Midland",
+    "genre_tags": [
+      "country",
+      "traditional country",
+      "country road"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:38:34.509537+00:00"
+  },
+  "1By9QBFnjZAoI83BZppHlt": {
+    "artist_name": "Billy Currington",
+    "genre_tags": [
+      "country",
+      "country pop",
+      "contemporary country"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:38:36.163352+00:00"
+  },
+  "4r63FhuTkUYltbVAg5TQnk": {
+    "artist_name": "DaBaby",
+    "genre_tags": [
+      "hip hop",
+      "rap",
+      "trap",
+      "southern hip hop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:38:37.824275+00:00"
+  },
+  "5vBSrE1xujD2FXYRarbAXc": {
+    "artist_name": "Olly Alexander (Years & Years)",
+    "genre_tags": [
+      "synth-pop",
+      "dance pop",
+      "indie pop",
+      "electropop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:38:40.552320+00:00"
+  },
+  "2ABREU7iSvhEV9Ktoj30ne": {
+    "artist_name": "I'll Take You There Choir",
+    "genre_tags": [
+      "choir",
+      "gospel",
+      "a cappella",
+      "soundtrack"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:38:42.654780+00:00"
+  },
+  "4FlG0V0jhLO4qGpayFOphj": {
+    "artist_name": "EST Gee",
+    "genre_tags": [
+      "hip hop",
+      "rap",
+      "trap",
+      "southern hip hop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:38:44.363003+00:00"
+  },
+  "6JK16RgnitAl8O9yFgmWPe": {
+    "artist_name": "Spinabenz",
+    "genre_tags": [
+      "hip hop",
+      "florida rap",
+      "trap",
+      "rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:38:46.732901+00:00"
+  },
+  "7hj7ffJe6UkF1gsMpuweSI": {
+    "artist_name": "Yungeen Ace",
+    "genre_tags": [
+      "hip hop",
+      "rap",
+      "florida rap",
+      "drill"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:38:49.096550+00:00"
+  },
+  "6VdfJb2OJp9dbZz0t5bedv": {
+    "artist_name": "FastMoney Goon",
+    "genre_tags": [
+      "hip hop",
+      "rap",
+      "southern hip hop",
+      "trap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:38:50.829091+00:00"
+  },
+  "482lFlWgAXTKFGC8C6imWq": {
+    "artist_name": "Whoppa Wit Da Choppa",
+    "genre_tags": [
+      "hip hop",
+      "rap",
+      "southern hip hop",
+      "trap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:38:52.531264+00:00"
+  },
+  "2hlmm7s2ICUX0LVIhVFlZQ": {
+    "artist_name": "Gunna",
+    "genre_tags": [
+      "hip hop",
+      "trap",
+      "rap",
+      "atl hip hop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:38:54.389152+00:00"
+  },
+  "21WS9wngs9AqFckK7yYJPM": {
+    "artist_name": "PnB Rock",
+    "genre_tags": [
+      "hip hop",
+      "trap",
+      "r&b",
+      "melodic rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:38:56.255383+00:00"
+  },
+  "6Xgp2XMz1fhVYe7i6yNAax": {
+    "artist_name": "Trippie Redd",
+    "genre_tags": [
+      "rap",
+      "trap",
+      "emo rap",
+      "melodic rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:38:58.814819+00:00"
+  },
+  "2kCcBybjl3SAtIcwdWpUe3": {
+    "artist_name": "Lil Peep",
+    "genre_tags": [
+      "emo rap",
+      "cloud rap",
+      "alternative hip hop",
+      "pop punk"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:39:00.748024+00:00"
+  },
+  "1RyvyyTE3xzB2ZywiAwp0i": {
+    "artist_name": "Future",
+    "genre_tags": [
+      "hip hop",
+      "trap",
+      "rap",
+      "atl hip hop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:39:02.602671+00:00"
+  },
+  "1fctva4kpRbg2k3v7kwRuS": {
+    "artist_name": "Rvssian",
+    "genre_tags": [
+      "reggaeton",
+      "latin trap",
+      "dancehall",
+      "latin pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:39:05.243027+00:00"
+  },
+  "1mcTU81TzQhprhouKaTkpq": {
+    "artist_name": "Rauw Alejandro",
+    "genre_tags": [
+      "reggaeton",
+      "latin pop",
+      "trap latino",
+      "urbano latino"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:39:08.453618+00:00"
+  },
+  "3ZpEKRjHaHANcpk10u6Ntq": {
+    "artist_name": "Ayra Starr",
+    "genre_tags": [
+      "afrobeats",
+      "afropop",
+      "r&b"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:39:10.186493+00:00"
+  },
+  "137W8MRPWKqSmrBGDBFSop": {
+    "artist_name": "Wiz Khalifa",
+    "genre_tags": [
+      "hip hop",
+      "rap",
+      "pop rap",
+      "east coast hip hop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:39:11.922035+00:00"
+  },
+  "67hb7towEyKvt5Z8Bx306c": {
+    "artist_name": "Empire Of The Sun",
+    "genre_tags": [
+      "indie pop",
+      "synth-pop",
+      "electropop",
+      "dance pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:39:13.974181+00:00"
+  },
+  "2sF5nNXnrrsCPZlt8ZpyGd": {
+    "artist_name": "Rich Amiri",
+    "genre_tags": [
+      "hip hop",
+      "rap",
+      "pluggnb",
+      "melodic rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:39:15.772173+00:00"
+  },
+  "6l3HvQ5sa6mXTsMTB19rO5": {
+    "artist_name": "J. Cole",
+    "genre_tags": [
+      "hip hop",
+      "rap",
+      "conscious hip hop",
+      "east coast hip hop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:39:17.490843+00:00"
+  },
+  "2XnBwblw31dfGnspMIwgWz": {
+    "artist_name": "Axwell /\\ Ingrosso",
+    "genre_tags": [
+      "edm",
+      "progressive house",
+      "electro house",
+      "dance pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:39:20.014094+00:00"
+  },
+  "1xNmvlEiICkRlRGqlNFZ43": {
+    "artist_name": "Axwell",
+    "genre_tags": [
+      "edm",
+      "house",
+      "progressive house",
+      "electro house"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:39:22.120008+00:00"
+  },
+  "6hyMWrxGBsOx6sWcVj1DqP": {
+    "artist_name": "Sebastian Ingrosso",
+    "genre_tags": [
+      "edm",
+      "progressive house",
+      "electro house",
+      "dance pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:39:23.905789+00:00"
+  },
+  "20sxb77xiYeusSH8cVdatc": {
+    "artist_name": "Meek Mill",
+    "genre_tags": [
+      "hip hop",
+      "rap",
+      "east coast hip hop",
+      "trap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:39:25.585018+00:00"
+  },
+  "6AUl0ykLLpvTktob97x9hO": {
+    "artist_name": "Tee Grizzley",
+    "genre_tags": [
+      "hip hop",
+      "trap",
+      "detroit hip hop",
+      "rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:39:27.398616+00:00"
+  },
+  "4AK6F7OLvEQ5QYCBNiQWHq": {
+    "artist_name": "One Direction",
+    "genre_tags": [
+      "pop",
+      "boy band",
+      "uk pop",
+      "pop rock"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:39:29.689267+00:00"
+  },
+  "3qiHUAX7zY4Qnjx8TNUzVx": {
+    "artist_name": "Yeat",
+    "genre_tags": [
+      "rap",
+      "trap",
+      "rage rap",
+      "cloud rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:39:31.993548+00:00"
+  },
+  "6HhV0jtMMK5HYnYgG0xgtz": {
+    "artist_name": "The War And Treaty",
+    "genre_tags": [
+      "americana",
+      "soul",
+      "country",
+      "r&b"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:39:36.706242+00:00"
+  },
+  "5iNrZmtVMtYev5M9yoWpEq": {
+    "artist_name": "Seeb",
+    "genre_tags": [
+      "dance pop",
+      "edm",
+      "electropop",
+      "tropical house"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:39:38.648629+00:00"
+  },
+  "0bFPzYoInpRUHOgTCt1o3P": {
+    "artist_name": "Stepz",
+    "genre_tags": [
+      "rock"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:39:40.471681+00:00"
+  },
+  "10exVja0key0uqUkk6LJRT": {
+    "artist_name": "Vance Joy",
+    "genre_tags": [
+      "indie pop",
+      "folk pop",
+      "pop",
+      "australian pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:39:42.183365+00:00"
+  },
+  "7J2lZBANizgPNfUzux31PV": {
+    "artist_name": "David Gray",
+    "genre_tags": [
+      "singer-songwriter",
+      "folk pop",
+      "soft rock",
+      "adult alternative"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:39:43.980021+00:00"
+  },
+  "5lwmRuXgjX8xIwlnauTZIP": {
+    "artist_name": "Romeo Santos",
+    "genre_tags": [
+      "bachata",
+      "latin",
+      "tropical",
+      "latin pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:39:45.504599+00:00"
+  },
+  "1YYp1qwJ7EAitFINQ7gOKV": {
+    "artist_name": "Kiko Rodriguez",
+    "genre_tags": [
+      "latin pop",
+      "tropical",
+      "salsa",
+      "cumbia"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:39:47.050830+00:00"
+  },
+  "3tqosLbNFNekyZyO2KJ6qd": {
+    "artist_name": "Mike Sherm",
+    "genre_tags": [
+      "hip hop",
+      "west coast rap",
+      "rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:39:49.305365+00:00"
+  },
+  "1xr2G8Hlx4QWmT9HaUbmoO": {
+    "artist_name": "Young Stoner Life",
+    "genre_tags": [
+      "hip hop",
+      "trap",
+      "rap",
+      "atlanta hip hop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:39:51.314597+00:00"
+  },
+  "14qypx78D3Jd1mm7c2BqQb": {
+    "artist_name": "T-Shyne",
+    "genre_tags": [
+      "hip hop",
+      "trap",
+      "rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:39:53.154826+00:00"
+  },
+  "0C0XlULifJtAgn6ZNCW2eu": {
+    "artist_name": "The Killers",
+    "genre_tags": [
+      "alternative rock",
+      "indie rock",
+      "new wave",
+      "dance rock"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:39:54.828613+00:00"
+  },
+  "56zdYcwtmdYq3WlBYQeHoA": {
+    "artist_name": "DJmegan23",
+    "genre_tags": [
+      "hip hop",
+      "trap",
+      "rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:39:57.448844+00:00"
+  },
+  "3CE6MgsLpKMDfYFtexgc8U": {
+    "artist_name": "LAZER DIM 700",
+    "genre_tags": [
+      "rap",
+      "pluggnb",
+      "melodic rap",
+      "trap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:39:59.337546+00:00"
+  },
+  "07XSN3sPlIlB2L2XNcTwJw": {
+    "artist_name": "KISS",
+    "genre_tags": [
+      "hard rock",
+      "classic rock",
+      "glam rock",
+      "arena rock"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:40:01.128723+00:00"
+  },
+  "23xFbA9rYgRX8mreqysWPc": {
+    "artist_name": "BossMan Dlow",
+    "genre_tags": [
+      "hip hop",
+      "trap",
+      "southern hip hop",
+      "rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:40:02.712390+00:00"
+  },
+  "5HK6QtizXJzCmoYTkvFRik": {
+    "artist_name": "Ndotz",
+    "genre_tags": [
+      "afrobeats",
+      "afropop",
+      "dancehall"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:40:08.040716+00:00"
+  },
+  "0ErzCpIMyLcjPiwT4elrtZ": {
+    "artist_name": "NLE Choppa",
+    "genre_tags": [
+      "hip hop",
+      "rap",
+      "memphis hip hop",
+      "trap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:40:11.112956+00:00"
+  },
+  "0yknvLWQZxwsMjhUhwWZQ8": {
+    "artist_name": "41",
+    "genre_tags": [
+      "hip hop",
+      "drill",
+      "new york drill",
+      "rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:40:12.699119+00:00"
+  },
+  "0hF6lbAjRsq4svrQUr5sgU": {
+    "artist_name": "Kyle Richh",
+    "genre_tags": [
+      "hip hop",
+      "bronx drill",
+      "ny drill",
+      "rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:40:16.031849+00:00"
+  },
+  "1yxSLGMDHlW21z4YXirZDS": {
+    "artist_name": "Black Eyed Peas",
+    "genre_tags": [
+      "pop",
+      "hip hop",
+      "dance pop",
+      "r&b"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:40:17.710300+00:00"
+  },
+  "0EmeFodog0BfCgMzAIvKQp": {
+    "artist_name": "Shakira",
+    "genre_tags": [
+      "latin pop",
+      "dance pop",
+      "colombian pop",
+      "latin"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:40:19.567357+00:00"
+  },
+  "0YC192cP3KPCRWx8zr8MfZ": {
+    "artist_name": "Hans Zimmer",
+    "genre_tags": [
+      "soundtrack",
+      "score",
+      "classical",
+      "cinematic",
+      "orchestral"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:40:22.208142+00:00"
+  },
+  "4nDoRrQiYLoBzwC5BhVJzF": {
+    "artist_name": "Camila Cabello",
+    "genre_tags": [
+      "pop",
+      "latin pop",
+      "dance pop",
+      "r&b"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:40:23.813165+00:00"
+  },
+  "0BvkDsjIUla7X0k6CSWh1I": {
+    "artist_name": "Luke Bryan",
+    "genre_tags": [
+      "country",
+      "contemporary country",
+      "country pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:40:25.586687+00:00"
+  },
+  "5Pwc4xIPtQLFEnJriah9YJ": {
+    "artist_name": "OneRepublic",
+    "genre_tags": [
+      "pop",
+      "pop rock",
+      "indie pop",
+      "dance pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:40:27.210916+00:00"
+  },
+  "6TsAG8Ve1icEC8ydeHm3C8": {
+    "artist_name": "Snow Strippers",
+    "genre_tags": [
+      "hyperpop",
+      "darkwave",
+      "electropop",
+      "emo rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:40:29.085570+00:00"
+  },
+  "43ZHCT0cAZBISjO8DG9PnE": {
+    "artist_name": "Elvis Presley",
+    "genre_tags": [
+      "rock and roll",
+      "rockabilly",
+      "pop",
+      "country",
+      "blues"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:40:32.006852+00:00"
+  },
+  "6icQOAFXDZKsumw3YXyusw": {
+    "artist_name": "Lil Yachty",
+    "genre_tags": [
+      "hip hop",
+      "trap",
+      "rap",
+      "cloud rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:40:35.381881+00:00"
+  },
+  "7wlFDEWiM5OoIAt8RSli8b": {
+    "artist_name": "YoungBoy Never Broke Again",
+    "genre_tags": [
+      "hip hop",
+      "rap",
+      "southern hip hop",
+      "trap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:40:37.067561+00:00"
+  },
+  "70rSvlI9SRspEr0C84bJ5Q": {
+    "artist_name": "EI8HT",
+    "genre_tags": [
+      "hip hop",
+      "trap",
+      "rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:40:38.868053+00:00"
+  },
+  "2tbvDi9eXf9XXp06LupkED": {
+    "artist_name": "Alice Deejay",
+    "genre_tags": [
+      "eurodance",
+      "trance",
+      "dance pop",
+      "electronic"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:40:40.505759+00:00"
+  },
+  "1GaBsp1ICIp1e6udgE7fba": {
+    "artist_name": "Kevin Lyttle",
+    "genre_tags": [
+      "dancehall",
+      "reggae",
+      "soca",
+      "caribbean pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:40:42.549856+00:00"
+  },
+  "6cK3NBO6uP7hh0oyuVELFl": {
+    "artist_name": "Saweetie",
+    "genre_tags": [
+      "hip hop",
+      "rap",
+      "pop rap",
+      "trap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:40:44.082245+00:00"
+  },
+  "77tT1kLj6mCWtFNqiOmP9H": {
+    "artist_name": "Daryl Hall & John Oates",
+    "genre_tags": [
+      "soft rock",
+      "soul",
+      "pop",
+      "rhythm and blues"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:40:46.237310+00:00"
+  },
+  "04gDigrS5kc9YWfZHwBETP": {
+    "artist_name": "Maroon 5",
+    "genre_tags": [
+      "pop",
+      "pop rock",
+      "dance pop",
+      "soft rock"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:40:47.975925+00:00"
+  },
+  "45TgXXqMDdF8BkjA83OM7z": {
+    "artist_name": "Rod Wave",
+    "genre_tags": [
+      "hip hop",
+      "rap",
+      "melodic rap",
+      "southern hip hop",
+      "rnb"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:40:50.407904+00:00"
+  },
+  "0jRqFvRKCDryHOgrgFqsKG": {
+    "artist_name": "Fools Garden",
+    "genre_tags": [
+      "pop rock",
+      "soft rock",
+      "europop",
+      "alternative rock"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:40:52.073218+00:00"
+  },
+  "3koiLjNrgRTNbOwViDipeA": {
+    "artist_name": "Marvin Gaye",
+    "genre_tags": [
+      "soul",
+      "classic soul",
+      "r&b",
+      "motown",
+      "funk"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:40:53.711036+00:00"
+  },
+  "75jNCko3SnEMI5gwGqrbb8": {
+    "artist_name": "Tammi Terrell",
+    "genre_tags": [
+      "soul",
+      "motown",
+      "rhythm and blues",
+      "classic soul"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:40:55.525189+00:00"
+  },
+  "5NGO30tJxFlKixkPSgXcFE": {
+    "artist_name": "The Police",
+    "genre_tags": [
+      "rock",
+      "new wave",
+      "reggae rock",
+      "pop rock"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:40:57.475829+00:00"
+  },
+  "4LLpKhyESsyAXpc4laK94U": {
+    "artist_name": "Mac Miller",
+    "genre_tags": [
+      "hip hop",
+      "rap",
+      "alternative hip hop",
+      "east coast hip hop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:40:59.342919+00:00"
+  },
+  "0lAWpj5szCSwM4rUMHYmrr": {
+    "artist_name": "M\u00e5neskin",
+    "genre_tags": [
+      "rock",
+      "alternative rock",
+      "glam rock",
+      "indie rock"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:41:01.188681+00:00"
+  },
+  "0BmLNz4nSLfoWYW1cYsElL": {
+    "artist_name": "Alexandra Stan",
+    "genre_tags": [
+      "dance pop",
+      "eurodance",
+      "electropop",
+      "europop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:41:03.340159+00:00"
+  },
+  "5AILMlfEtVO0ehMpDhesME": {
+    "artist_name": "Kate Hudson",
+    "genre_tags": [
+      "pop",
+      "holiday"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:41:05.287354+00:00"
+  },
+  "74KM79TiuVKeVCqs8QtB0B": {
+    "artist_name": "Sabrina Carpenter",
+    "genre_tags": [
+      "pop",
+      "bedroom pop",
+      "indie pop",
+      "dance pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:41:07.478203+00:00"
+  },
+  "6Tz0QRoe083BcOo2YbG9lV": {
+    "artist_name": "Nena",
+    "genre_tags": [
+      "neue deutsche welle",
+      "pop rock",
+      "synth pop",
+      "80s"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:41:09.968564+00:00"
+  },
+  "2gBjLmx6zQnFGQJCAQpRgw": {
+    "artist_name": "Nelly",
+    "genre_tags": [
+      "hip hop",
+      "pop rap",
+      "r&b",
+      "southern hip hop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:41:11.736290+00:00"
+  },
+  "3AuMNF8rQAKOzjYppFNAoB": {
+    "artist_name": "Kelly Rowland",
+    "genre_tags": [
+      "r&b",
+      "pop",
+      "dance pop",
+      "urban contemporary"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:41:13.511154+00:00"
+  },
+  "3Z02hBLubJxuFJfhacLSDc": {
+    "artist_name": "Bryan Adams",
+    "genre_tags": [
+      "rock",
+      "soft rock",
+      "classic rock",
+      "pop rock"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:41:15.420236+00:00"
+  },
+  "1f5GqyOPo0CkotzzRwviBu": {
+    "artist_name": "The Lonely Island",
+    "genre_tags": [
+      "comedy rap",
+      "hip hop",
+      "pop rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:41:17.228664+00:00"
+  },
+  "7I3bkknknQkIiatWiupQgD": {
+    "artist_name": "Beach Weather",
+    "genre_tags": [
+      "indie pop",
+      "indie rock",
+      "alternative rock",
+      "bedroom pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:41:19.107152+00:00"
+  },
+  "4nVa6XlBFlIkF6msW57PHp": {
+    "artist_name": "Hanumankind",
+    "genre_tags": [
+      "hip hop",
+      "indian hip hop",
+      "rap",
+      "desi hip hop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:41:20.780665+00:00"
+  },
+  "6tYCSHLtTI54AQJFOMfU45": {
+    "artist_name": "Kalmi",
+    "genre_tags": [
+      "hip hop",
+      "rap",
+      "indian hip hop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:41:22.487599+00:00"
+  },
+  "3CDKmzJu6uwEGnPLLZffpD": {
+    "artist_name": "Frankie Valli",
+    "genre_tags": [
+      "oldies",
+      "vocal harmony group",
+      "brill building pop",
+      "doo-wop",
+      "pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:41:24.740345+00:00"
+  },
+  "5XenQ7XfcvQdfIbpLEFaKQ": {
+    "artist_name": "GoldLink",
+    "genre_tags": [
+      "hip hop",
+      "rap",
+      "dmv rap",
+      "alternative hip hop",
+      "future beats"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:41:26.379198+00:00"
+  },
+  "3tlXnStJ1fFhdScmQeLpuG": {
+    "artist_name": "Brent Faiyaz",
+    "genre_tags": [
+      "r&b",
+      "alternative r&b",
+      "soul",
+      "hip hop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:41:28.543768+00:00"
+  },
+  "1DvtabXAjfrMihPP6JQdHs": {
+    "artist_name": "Shy Glizzy",
+    "genre_tags": [
+      "hip hop",
+      "rap",
+      "trap",
+      "east coast hip hop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:41:31.080037+00:00"
+  },
+  "2qoQgPAilErOKCwE2Y8wOG": {
+    "artist_name": "GloRilla",
+    "genre_tags": [
+      "hip hop",
+      "rap",
+      "memphis hip hop",
+      "trap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:41:33.446090+00:00"
+  },
+  "2oQX8QiMXOyuqbcZEFsZfm": {
+    "artist_name": "El Alfa",
+    "genre_tags": [
+      "dembow",
+      "latin",
+      "reggaeton",
+      "urbano latino"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:41:35.147195+00:00"
+  },
+  "1TtXnWcUs0FCkaZDPGYHdf": {
+    "artist_name": "Darell",
+    "genre_tags": [
+      "reggaeton",
+      "latin trap",
+      "urbano latino",
+      "trap latino"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:41:36.799798+00:00"
+  },
+  "3RtNN1VnooWEn3KQk03DUL": {
+    "artist_name": "Noriel",
+    "genre_tags": [
+      "latin trap",
+      "reggaeton",
+      "urban latino",
+      "trap latino"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:41:38.529221+00:00"
+  },
+  "1gRNBaI4yn6wCCTvRhGWh8": {
+    "artist_name": "Don McLean",
+    "genre_tags": [
+      "folk rock",
+      "soft rock",
+      "singer-songwriter",
+      "classic rock",
+      "country"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:41:40.304814+00:00"
+  },
+  "0jPHHnU8GUWEF7rwPE9osY": {
+    "artist_name": "Jordan Adetunji",
+    "genre_tags": [
+      "r&b",
+      "pop r&b",
+      "indie r&b"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:41:42.054100+00:00"
+  },
+  "2w7IutHv5g4e8LumrwtjWR": {
+    "artist_name": "Stardust",
+    "genre_tags": [
+      "french house",
+      "filter house",
+      "dance",
+      "electronic"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:41:43.715492+00:00"
+  },
+  "2XOvFG8pp1XAV1V6ZJABim": {
+    "artist_name": "Benjamin Diamond",
+    "genre_tags": [
+      "french house",
+      "dance pop",
+      "nu disco",
+      "electronic"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:41:45.530656+00:00"
+  },
+  "24JRvbKfTcF2x7c2kCCJrW": {
+    "artist_name": "Alan Braxe",
+    "genre_tags": [
+      "french house",
+      "filter house",
+      "dance",
+      "electronic"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:41:49.119449+00:00"
+  },
+  "41vv2Tj1knysv6MuFUmdwi": {
+    "artist_name": "Thomas Bangalter",
+    "genre_tags": [
+      "french house",
+      "electronic",
+      "dance",
+      "filter house"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:41:51.150604+00:00"
+  },
+  "70kkdajctXSbqSMJbQO424": {
+    "artist_name": "Kacey Musgraves",
+    "genre_tags": [
+      "country",
+      "country pop",
+      "folk",
+      "pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:41:53.002080+00:00"
+  },
+  "0xliTEbFfy5HQHvsTknTkX": {
+    "artist_name": "Alphaville",
+    "genre_tags": [
+      "new wave",
+      "synth-pop",
+      "pop rock",
+      "80s"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:41:54.746005+00:00"
+  },
+  "3grHWM9bx2E9vwJCdlRv9O": {
+    "artist_name": "Kenny Chesney",
+    "genre_tags": [
+      "country",
+      "country pop",
+      "contemporary country"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:41:56.893018+00:00"
+  },
+  "6qxpnaukVayrQn6ViNvu9I": {
+    "artist_name": "BigXthaPlug",
+    "genre_tags": [
+      "hip hop",
+      "rap",
+      "southern hip hop",
+      "texas rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:41:58.531580+00:00"
+  },
+  "6QtgPSJPSzcnn7dPZ4VINp": {
+    "artist_name": "King Von",
+    "genre_tags": [
+      "chicago rap",
+      "hip hop",
+      "trap",
+      "drill"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:42:00.581085+00:00"
+  },
+  "1Tie3AZgLQZqYEp8Fv4zOZ": {
+    "artist_name": "Koe Wetzel",
+    "genre_tags": [
+      "country",
+      "red dirt country",
+      "texas country",
+      "outlaw country"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:42:02.474539+00:00"
+  },
+  "6LEeAFiJF8OuPx747e1wxR": {
+    "artist_name": "Blood Orange",
+    "genre_tags": [
+      "indie r&b",
+      "art pop",
+      "neo soul",
+      "indie pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:42:04.269443+00:00"
+  },
+  "4xPQFgDA5M2xa0ZGo5iIsv": {
+    "artist_name": "\u00a5$",
+    "genre_tags": [
+      "hip hop",
+      "rap",
+      "kanye west",
+      "alternative hip hop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:42:06.275466+00:00"
+  },
+  "5dHt1vcEm9qb8fCyLcB3HL": {
+    "artist_name": "A$AP Ferg",
+    "genre_tags": [
+      "hip hop",
+      "trap",
+      "east coast hip hop",
+      "rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:42:08.265894+00:00"
+  },
+  "0rlS0SzVFk8BoiAW0fGBbN": {
+    "artist_name": "Salaam Remi",
+    "genre_tags": [
+      "hip hop",
+      "r&b",
+      "neo soul",
+      "urban contemporary"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:42:10.106653+00:00"
+  },
+  "4dYQmk5ma04mZ1KJ9KkAQK": {
+    "artist_name": "Kacy Hill",
+    "genre_tags": [
+      "indie pop",
+      "art pop",
+      "dream pop",
+      "electropop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:42:11.844699+00:00"
+  },
+  "2fBU7rOViK7ywwHCIYEa7h": {
+    "artist_name": "Dee Billz",
+    "genre_tags": [
+      "hip hop",
+      "drill",
+      "new york drill"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:42:16.352726+00:00"
+  },
+  "1frmN1C7BmO6wKo7iQhar2": {
+    "artist_name": "Kai Swervo",
+    "genre_tags": [
+      "hip hop",
+      "trap",
+      "chicago rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:42:17.932212+00:00"
+  },
+  "3VzzWMyEQci155HpLwKVZc": {
+    "artist_name": "KJ Swervo",
+    "genre_tags": [
+      "hip hop",
+      "rap",
+      "trap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:42:19.733650+00:00"
+  },
+  "2jAzx88tHo3KNYauXANisl": {
+    "artist_name": "Yellow House",
+    "genre_tags": [
+      "indie folk",
+      "dream pop",
+      "lo-fi indie"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:42:22.326570+00:00"
+  },
+  "3VNITwohbvU5Wuy5PC6dsI": {
+    "artist_name": "Kool & The Gang",
+    "genre_tags": [
+      "funk",
+      "soul",
+      "r&b",
+      "disco",
+      "urban contemporary"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:42:24.038717+00:00"
+  },
+  "3D0fPWwGl1B3s2zZR1lzKk": {
+    "artist_name": "Yung Sherman",
+    "genre_tags": [
+      "swedish hip hop",
+      "cloud rap",
+      "trap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:42:26.489115+00:00"
+  },
+  "7p9z8XOXVNeBNvs9EOxX2W": {
+    "artist_name": "Glokk40Spaz",
+    "genre_tags": [
+      "hip hop",
+      "rap",
+      "chicago rap",
+      "drill"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:42:28.126914+00:00"
+  },
+  "6N2Q9haXoRiIiSQTRv9MSb": {
+    "artist_name": "HXG",
+    "genre_tags": [
+      "hip hop",
+      "rap",
+      "trap",
+      "experimental hip hop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:42:29.871269+00:00"
+  },
+  "57vWImR43h4CaDao012Ofp": {
+    "artist_name": "Steve Lacy",
+    "genre_tags": [
+      "indie r&b",
+      "neo soul",
+      "indie pop",
+      "funk"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:42:31.609564+00:00"
+  },
+  "66CXWjxzNUsdJxJ2JdwvnR": {
+    "artist_name": "Ariana Grande",
+    "genre_tags": [
+      "pop",
+      "dance pop",
+      "r&b",
+      "electropop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:42:33.440203+00:00"
+  },
+  "0iEtIxbK0KxaSlF7G42ZOp": {
+    "artist_name": "Metro Boomin",
+    "genre_tags": [
+      "hip hop",
+      "trap",
+      "rap",
+      "southern hip hop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:42:36.013086+00:00"
+  },
+  "13ubrt8QOOCPljQ2FL1Kca": {
+    "artist_name": "A$AP Rocky",
+    "genre_tags": [
+      "hip hop",
+      "rap",
+      "east coast hip hop",
+      "cloud rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:42:37.761488+00:00"
+  },
+  "4GGfAshSkqoxpZdoaHm7ky": {
+    "artist_name": "ERNEST",
+    "genre_tags": [
+      "country",
+      "country pop",
+      "nashville country"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:42:39.494285+00:00"
+  },
+  "246dkjvS1zLTtiykXe5h60": {
+    "artist_name": "Post Malone",
+    "genre_tags": [
+      "pop",
+      "hip hop",
+      "trap",
+      "melodic rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:42:41.219311+00:00"
+  },
+  "1Yj5Xey7kTwvZla8sqdsdE": {
+    "artist_name": "Cris MJ",
+    "genre_tags": [
+      "reggaeton",
+      "latin pop",
+      "urbano latino",
+      "trap latino"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:42:43.082021+00:00"
+  },
+  "0PCCGZ0wGLizHt2KZ7hhA2": {
+    "artist_name": "Artemas",
+    "genre_tags": [
+      "pop",
+      "indie pop",
+      "alt pop",
+      "bedroom pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:42:44.715110+00:00"
+  },
+  "5SXuuuRpukkTvsLuUknva1": {
+    "artist_name": "Baby Keem",
+    "genre_tags": [
+      "hip hop",
+      "rap",
+      "west coast rap",
+      "trap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:42:46.624153+00:00"
+  },
+  "3y2cIKLjiOlp1Np37WiUdH": {
+    "artist_name": "Shaboozey",
+    "genre_tags": [
+      "country",
+      "country pop",
+      "americana",
+      "hip hop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:42:48.244258+00:00"
+  },
+  "2LakckgvXEtJlKOYP6BO11": {
+    "artist_name": "Lancey Foux",
+    "genre_tags": [
+      "uk hip hop",
+      "rap",
+      "trap",
+      "afroswing"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:42:50.453986+00:00"
+  },
+  "3FUY2gzHeIiaesXtOAdB7A": {
+    "artist_name": "Train",
+    "genre_tags": [
+      "pop rock",
+      "soft rock",
+      "adult contemporary",
+      "pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:42:52.398872+00:00"
+  },
+  "2h93pZq0e7k5yf4dywlkpM": {
+    "artist_name": "Frank Ocean",
+    "genre_tags": [
+      "neo soul",
+      "r&b",
+      "indie r&b",
+      "hip hop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:42:54.094295+00:00"
+  },
+  "5vSQUyT33qxr1xAX2Tkf3A": {
+    "artist_name": "Clams Casino",
+    "genre_tags": [
+      "hip hop",
+      "cloud rap",
+      "instrumental hip hop",
+      "chillwave"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:42:56.292257+00:00"
+  },
+  "6M2wZ9GZgrQXHCFfjv46we": {
+    "artist_name": "Dua Lipa",
+    "genre_tags": [
+      "pop",
+      "dance pop",
+      "electropop",
+      "disco pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:42:58.012982+00:00"
+  },
+  "7tFehEdzjjoeiwUExR89qs": {
+    "artist_name": "Kankan",
+    "genre_tags": [
+      "rap",
+      "hip hop",
+      "pluggnb",
+      "trap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:42:59.975382+00:00"
+  },
+  "4VCriUU9CsPnUvoAsxVk1p": {
+    "artist_name": "310babii",
+    "genre_tags": [
+      "hip hop",
+      "west coast rap",
+      "rap",
+      "gangster rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:43:01.671116+00:00"
+  },
+  "3Fl1V19tmjt57oBdxXKAjJ": {
+    "artist_name": "Blueface",
+    "genre_tags": [
+      "hip hop",
+      "west coast rap",
+      "rap",
+      "trap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:43:03.454914+00:00"
+  },
+  "3ppQEG71r7jVpI8RudzycF": {
+    "artist_name": "OHGEESY",
+    "genre_tags": [
+      "hip hop",
+      "west coast rap",
+      "rap",
+      "gangster rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:43:05.023717+00:00"
+  },
+  "1l61CX1j6go8arTjPH9wy0": {
+    "artist_name": "BlueBucksClan",
+    "genre_tags": [
+      "hip hop",
+      "west coast rap",
+      "rap",
+      "trap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:43:07.011812+00:00"
+  },
+  "7iZtZyCzp3LItcw1wtPI3D": {
+    "artist_name": "Rae Sremmurd",
+    "genre_tags": [
+      "hip hop",
+      "trap",
+      "southern hip hop",
+      "pop rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:43:08.680491+00:00"
+  },
+  "3xk7A9sc1fW5PtJwXQFWiX": {
+    "artist_name": "narr",
+    "genre_tags": [
+      "dark ambient",
+      "experimental"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:43:11.006372+00:00"
+  },
+  "6BhoGzrwRr9eELLBJ55ldo": {
+    "artist_name": "Eugy Official",
+    "genre_tags": [
+      "afrobeats",
+      "afropop",
+      "dancehall",
+      "r&b"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:43:12.689370+00:00"
+  },
+  "4TAoP0f9OuWZUesao43xUW": {
+    "artist_name": "Mr Eazi",
+    "genre_tags": [
+      "afrobeats",
+      "afropop",
+      "dancehall",
+      "highlife"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:43:14.317309+00:00"
+  },
+  "3fMbdgg4jU18AjLCKBhRSm": {
+    "artist_name": "Michael Jackson",
+    "genre_tags": [
+      "pop",
+      "r&b",
+      "soul",
+      "funk",
+      "dance pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:43:16.085311+00:00"
+  },
+  "7o95ZoZt5ZYn31e9z1Hc0a": {
+    "artist_name": "Natasha Bedingfield",
+    "genre_tags": [
+      "pop",
+      "dance pop",
+      "uk pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:43:17.754844+00:00"
+  },
+  "250b0Wlc5Vk0CoUsaCY84M": {
+    "artist_name": "JENNIE",
+    "genre_tags": [
+      "k-pop",
+      "k-pop girl group",
+      "pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:43:19.431779+00:00"
+  },
+  "1pBLC0qVRTB5zVMuteQ9jJ": {
+    "artist_name": "Lily-Rose Depp",
+    "genre_tags": [
+      "pop",
+      "dance pop",
+      "r&b"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:43:22.509405+00:00"
+  },
+  "6oMuImdp5ZcFhWP0ESe6mG": {
+    "artist_name": "Migos",
+    "genre_tags": [
+      "hip hop",
+      "trap",
+      "rap",
+      "southern hip hop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:43:24.141855+00:00"
+  },
+  "0Ai6AfyHUiBw0uQKESpXF2": {
+    "artist_name": "Brock",
+    "genre_tags": [
+      "hip hop",
+      "rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:43:27.450389+00:00"
+  },
+  "2GRDbUJRZwKzeiwxrjJdmQ": {
+    "artist_name": "2Rare",
+    "genre_tags": [
+      "hip hop",
+      "rap",
+      "trap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:43:29.266354+00:00"
+  },
+  "5QKyvX7wrOBlHlu034mbnH": {
+    "artist_name": "Jmoney",
+    "genre_tags": [
+      "hip hop",
+      "trap",
+      "rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:43:30.773159+00:00"
+  },
+  "4YKJN54BF6iP4IEPvAUU2n": {
+    "artist_name": "Bril",
+    "genre_tags": [
+      "hip hop",
+      "rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:43:32.540886+00:00"
+  },
+  "5CfPXXv7fxuj8CeegMa5hK": {
+    "artist_name": "gangwalkk",
+    "genre_tags": [
+      "hip hop",
+      "rap",
+      "underground hip hop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:43:36.841583+00:00"
+  },
+  "1grN0519h2zYqpRtYbDZAl": {
+    "artist_name": "Larry June",
+    "genre_tags": [
+      "hip hop",
+      "west coast rap",
+      "rap",
+      "melodic rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:43:38.787202+00:00"
+  },
+  "757aE44tKEUQEqRuT6GnEB": {
+    "artist_name": "Roddy Ricch",
+    "genre_tags": [
+      "hip hop",
+      "rap",
+      "trap",
+      "west coast rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:43:40.659586+00:00"
+  },
+  "1uNFoZAHBGtllmzznpCI3s": {
+    "artist_name": "Justin Bieber",
+    "genre_tags": [
+      "pop",
+      "dance pop",
+      "r&b",
+      "teen pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:43:42.337260+00:00"
+  },
+  "2wzro1nMLkaoWx5geebHIp": {
+    "artist_name": "krush",
+    "genre_tags": [
+      "hip hop",
+      "turntablism",
+      "instrumental hip hop",
+      "jazz rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:43:44.526122+00:00"
+  },
+  "2ojqsY1ycYzZOpLDBBwHPU": {
+    "artist_name": "Homixide Gang",
+    "genre_tags": [
+      "rap",
+      "trap",
+      "pluggnb",
+      "atlanta hip hop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:43:49.590962+00:00"
+  },
+  "4yTmEo2clwWq2jwelvqgVv": {
+    "artist_name": "Fredo Bang",
+    "genre_tags": [
+      "rap",
+      "hip hop",
+      "southern hip hop",
+      "trap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:43:51.489503+00:00"
+  },
+  "3BcgTyEdL81zMljmXcilZM": {
+    "artist_name": "Jenn Carter",
+    "genre_tags": [
+      "hip hop",
+      "drill",
+      "new york drill",
+      "rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:43:53.343689+00:00"
+  },
+  "6p5JxpTc7USNnBnLzctyd4": {
+    "artist_name": "Phillip Phillips",
+    "genre_tags": [
+      "folk pop",
+      "pop rock",
+      "acoustic pop",
+      "americana"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:43:55.083733+00:00"
+  },
+  "2EMAnMvWE2eb56ToJVfCWs": {
+    "artist_name": "Bryson Tiller",
+    "genre_tags": [
+      "r&b",
+      "trap soul",
+      "pop r&b",
+      "hip hop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:43:57.251452+00:00"
+  },
+  "6XxWMVFDYeKfNeX4Gb4ePg": {
+    "artist_name": "xonez",
+    "genre_tags": [
+      "electronic",
+      "edm",
+      "dance pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:43:59.309858+00:00"
+  },
+  "4qdYVEtGOxMUgkrxSdtqhu": {
+    "artist_name": "benihxnx",
+    "genre_tags": [
+      "lo-fi beats",
+      "chillhop",
+      "hip hop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:44:02.082463+00:00"
+  },
+  "43s6uFZrdusv7ggmDSpO41": {
+    "artist_name": "TaTa",
+    "genre_tags": [
+      "bronx drill",
+      "hip hop",
+      "rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:44:03.800572+00:00"
+  },
+  "46HzS7yz0c9udVwtbHk1sx": {
+    "artist_name": "Cochise",
+    "genre_tags": [
+      "hip hop",
+      "rap",
+      "trap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:44:05.369995+00:00"
+  },
+  "2l35CQqtYRh3d8ZIiBep4v": {
+    "artist_name": "MKTO",
+    "genre_tags": [
+      "pop",
+      "dance pop",
+      "indie pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:44:07.851030+00:00"
+  },
+  "3jhCs89xtNZOfHvMtiyeZn": {
+    "artist_name": "foenem2tact",
+    "genre_tags": [
+      "chicago rap",
+      "drill",
+      "hip hop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:44:09.410299+00:00"
+  },
+  "4Z5j7vmjX6CBsl01mz7BOV": {
+    "artist_name": "Kyle Richhh",
+    "genre_tags": [
+      "hip hop",
+      "rap",
+      "trap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:44:11.029660+00:00"
+  },
+  "7rV5sC1SKoqIAaKtPUzUm2": {
+    "artist_name": "Sdot Goo",
+    "genre_tags": [
+      "hip hop",
+      "rap",
+      "east coast hip hop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:44:12.664036+00:00"
+  },
+  "2Ggj5XNlIb4Lnbqe307FyB": {
+    "artist_name": "Lola Brooke",
+    "genre_tags": [
+      "hip hop",
+      "rap",
+      "new york rap",
+      "pop rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:44:14.908385+00:00"
+  },
+  "7noHmhJcMGesDu139dfQ3I": {
+    "artist_name": "AXL BEATS",
+    "genre_tags": [
+      "hip hop",
+      "trap",
+      "rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:44:16.511996+00:00"
+  },
+  "5jqB3mRsT2WTt15gNhA2gL": {
+    "artist_name": "PNV Mell",
+    "genre_tags": [
+      "hip hop",
+      "rap",
+      "trap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:44:18.212752+00:00"
+  },
+  "5VeIpypv6ZlZQvfjOkYr2Y": {
+    "artist_name": "Trapgod Glizzoe",
+    "genre_tags": [
+      "hip hop",
+      "trap",
+      "rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:44:19.903125+00:00"
+  },
+  "3DbwFQlvLxRSi2uX8mf81A": {
+    "artist_name": "Sexyy Red",
+    "genre_tags": [
+      "hip hop",
+      "rap",
+      "trap",
+      "dirty south rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:44:21.955374+00:00"
+  },
+  "0Jau0uelDnejFUq6zK88Ze": {
+    "artist_name": "Slimenese",
+    "genre_tags": [
+      "hip hop",
+      "trap",
+      "rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:44:23.543384+00:00"
+  },
+  "6olE6TJLqED3rqDCT0FyPh": {
+    "artist_name": "Nirvana",
+    "genre_tags": [
+      "grunge",
+      "alternative rock",
+      "rock",
+      "permanent wave"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:44:25.289148+00:00"
+  },
+  "7pEVNuJRlpDXlsrcq32yHp": {
+    "artist_name": "Atlus",
+    "genre_tags": [
+      "classic rock",
+      "heartland rock",
+      "rock",
+      "album rock"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:44:27.118408+00:00"
+  },
+  "3FoFW2AoUGRHBacC6i4x4p": {
+    "artist_name": "Russ Millions",
+    "genre_tags": [
+      "uk rap",
+      "drill",
+      "afroswing",
+      "grime"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:44:29.074455+00:00"
+  },
+  "7b79bQFziJFedJb75k6hFt": {
+    "artist_name": "Tion Wayne",
+    "genre_tags": [
+      "uk rap",
+      "afroswing",
+      "grime",
+      "uk hip hop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:44:31.402492+00:00"
+  },
+  "5c0lDrNyT2RnFhujZpPIas": {
+    "artist_name": "Victor Thompson",
+    "genre_tags": [
+      "gospel",
+      "afropop",
+      "african gospel"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:44:33.147820+00:00"
+  },
+  "6QdzKE9cMAEFZj1pYcxpsf": {
+    "artist_name": "Ehis 'D' Greatest",
+    "genre_tags": [
+      "afrobeats",
+      "gospel",
+      "african gospel"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:44:34.761270+00:00"
+  },
+  "1tQiHnuwQxWAAaFHyTqRFu": {
+    "artist_name": "Welmz",
+    "genre_tags": [
+      "pop",
+      "sped up",
+      "bedroom pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:44:36.849668+00:00"
+  },
+  "6AgTAQt8XS6jRWi4sX7w49": {
+    "artist_name": "Polo G",
+    "genre_tags": [
+      "hip hop",
+      "rap",
+      "chicago rap",
+      "melodic rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:44:38.384529+00:00"
+  },
+  "2LIk90788K0zvyj2JJVwkJ": {
+    "artist_name": "Jack Harlow",
+    "genre_tags": [
+      "hip hop",
+      "rap",
+      "pop rap",
+      "kentucky hip hop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:44:40.228178+00:00"
+  },
+  "0QJIPDAEDILuo8AIq3pMuU": {
+    "artist_name": "M.I.A.",
+    "genre_tags": [
+      "art pop",
+      "hip hop",
+      "dancehall",
+      "electropop",
+      "indie pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:44:42.088828+00:00"
+  },
+  "6jGMq4yGs7aQzuGsMgVgZR": {
+    "artist_name": "Lil Tjay",
+    "genre_tags": [
+      "hip hop",
+      "rap",
+      "melodic rap",
+      "pop rap",
+      "trap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:44:44.119224+00:00"
+  },
+  "57LYzLEk2LcFghVwuWbcuS": {
+    "artist_name": "Summer Walker",
+    "genre_tags": [
+      "r&b",
+      "soul",
+      "contemporary r&b",
+      "pop r&b"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:44:45.807876+00:00"
+  },
+  "6tbjWDEIzxoDsBA1FuhfPW": {
+    "artist_name": "Madonna",
+    "genre_tags": [
+      "pop",
+      "dance pop",
+      "post-disco",
+      "new wave pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:44:47.798682+00:00"
+  },
+  "4j56EQDQu5XnL7R3E9iFJT": {
+    "artist_name": "Young the Giant",
+    "genre_tags": [
+      "indie rock",
+      "indie pop",
+      "alternative rock"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:44:50.500580+00:00"
+  },
+  "3S0tlB4fE7ChxI2pWz8Xip": {
+    "artist_name": "Giggs",
+    "genre_tags": [
+      "uk hip hop",
+      "grime",
+      "rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:44:52.923476+00:00"
+  },
+  "02kJSzxNuaWGqwubyUba0Z": {
+    "artist_name": "G-Eazy",
+    "genre_tags": [
+      "hip hop",
+      "rap",
+      "west coast rap",
+      "pop rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:44:54.773202+00:00"
+  },
+  "4IVAbR2w4JJNJDDRFP3E83": {
+    "artist_name": "6LACK",
+    "genre_tags": [
+      "r&b",
+      "alternative r&b",
+      "hip hop",
+      "trap soul"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:44:57.465217+00:00"
+  },
+  "0rpUnzu4JIoRkKkGvdcm7b": {
+    "artist_name": "Lil Eazzyy",
+    "genre_tags": [
+      "hip hop",
+      "chicago rap",
+      "drill",
+      "rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:44:59.177598+00:00"
+  },
+  "1fYVmAFB7sC7eDoF3mJXla": {
+    "artist_name": "Wande Coal",
+    "genre_tags": [
+      "afrobeats",
+      "afropop",
+      "nigerian pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:45:00.718052+00:00"
+  },
+  "64oW4P0vsDhlorOxZKQi6a": {
+    "artist_name": "DJ Tunez",
+    "genre_tags": [
+      "afrobeats",
+      "afropop",
+      "nigerian pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:45:03.454521+00:00"
+  },
+  "7CGSp2GbiOpLPSq61qjxf8": {
+    "artist_name": "midwxst",
+    "genre_tags": [
+      "hip hop",
+      "rap",
+      "pluggnb",
+      "emo rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:45:07.367261+00:00"
+  },
+  "2J6pigOrBmKQgqJUY5UM7r": {
+    "artist_name": "Matt OX",
+    "genre_tags": [
+      "hip hop",
+      "rap",
+      "pluggnb",
+      "trap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:45:09.107489+00:00"
+  },
+  "45gHcnDnMC15sgx3VL7ROG": {
+    "artist_name": "42 Dugg",
+    "genre_tags": [
+      "hip hop",
+      "rap",
+      "detroit hip hop",
+      "trap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:45:10.800907+00:00"
+  },
+  "7rkW85dBwwrJtlHRDkJDAC": {
+    "artist_name": "NAV",
+    "genre_tags": [
+      "rap",
+      "trap",
+      "hip hop",
+      "canadian hip hop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:45:12.385039+00:00"
+  },
+  "5cBYCQwYq0heqBluY3VY1v": {
+    "artist_name": "Big Havi",
+    "genre_tags": [
+      "hip hop",
+      "rap",
+      "southern hip hop",
+      "trap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:45:14.026289+00:00"
+  },
+  "4FeLiFUPdxVfFo8oOfA4BH": {
+    "artist_name": "Rah Swish",
+    "genre_tags": [
+      "hip hop",
+      "rap",
+      "trap",
+      "drill"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:45:15.661486+00:00"
+  },
+  "2OLCz6M82gOFqBo5rNkg4f": {
+    "artist_name": "725",
+    "genre_tags": [
+      "edm",
+      "electro house",
+      "dance pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:45:17.301951+00:00"
+  },
+  "0QHgL1lAIqAw0HtD7YldmP": {
+    "artist_name": "DJ Khaled",
+    "genre_tags": [
+      "hip hop",
+      "rap",
+      "pop rap",
+      "trap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:45:19.039868+00:00"
+  },
+  "181bsRPaVXVlUKXrxwZfHK": {
+    "artist_name": "Megan Thee Stallion",
+    "genre_tags": [
+      "hip hop",
+      "rap",
+      "trap",
+      "pop rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:45:21.090070+00:00"
+  },
+  "7ibAWtDtmEfaVhc1FJ3Vl9": {
+    "artist_name": "Eric Bellinger",
+    "genre_tags": [
+      "r&b",
+      "contemporary r&b",
+      "pop r&b",
+      "urban contemporary"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:45:23.240445+00:00"
+  },
+  "17lzZA2AlOHwCwFALHttmp": {
+    "artist_name": "2 Chainz",
+    "genre_tags": [
+      "hip hop",
+      "trap",
+      "southern hip hop",
+      "rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:45:24.866137+00:00"
+  },
+  "1tG7s7S4sq2eFFW0QZyLbm": {
+    "artist_name": "Sheff G",
+    "genre_tags": [
+      "brooklyn drill",
+      "hip hop",
+      "rap",
+      "drill"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:45:26.720678+00:00"
+  },
+  "7gXy60xRcwYujBFoYHnR2O": {
+    "artist_name": "Big Red Machine",
+    "genre_tags": [
+      "indie folk",
+      "indie pop",
+      "folk pop",
+      "chamber pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:45:33.382895+00:00"
+  },
+  "4EVpmkEwrLYEg6jIsiPMIb": {
+    "artist_name": "Fleet Foxes",
+    "genre_tags": [
+      "indie folk",
+      "chamber pop",
+      "folk rock",
+      "neo-folk"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:45:35.317619+00:00"
+  },
+  "7K5Lm5dxoEwEpOS0Fc3l3s": {
+    "artist_name": "Ana\u00efs Mitchell",
+    "genre_tags": [
+      "folk",
+      "indie folk",
+      "chamber pop",
+      "singer-songwriter"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:45:36.894548+00:00"
+  },
+  "3l4fsEzoeabsET7ddv0lZW": {
+    "artist_name": "Mc Delux",
+    "genre_tags": [
+      "funk carioca",
+      "brazilian funk",
+      "funk"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:45:38.905597+00:00"
+  },
+  "0rb23mC6LLZ3o15qcdSzjx": {
+    "artist_name": "DJ Guih Da ZO",
+    "genre_tags": [
+      "funk carioca",
+      "brazilian funk",
+      "funk ostenta\u00e7\u00e3o"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:45:43.213500+00:00"
+  },
+  "7DrppAvqI2BVTS9cS7LrUu": {
+    "artist_name": "Jb sleeze",
+    "genre_tags": [
+      "hip hop",
+      "rap",
+      "dirty south rap",
+      "trap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:45:45.054805+00:00"
+  },
+  "6Moo3ent5MLSAm1pKQraOJ": {
+    "artist_name": "mdot ebk",
+    "genre_tags": [
+      "hip hop",
+      "rap",
+      "west coast rap",
+      "gangster rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:45:46.995710+00:00"
+  },
+  "5K40oVPnyr3hY1Z9igc6WO": {
+    "artist_name": "eddie gz",
+    "genre_tags": [
+      "hip hop",
+      "rap",
+      "chicago rap",
+      "drill"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:45:48.665305+00:00"
+  },
+  "7sWzku81OpTXm3H20H97qw": {
+    "artist_name": "Nesty Gzz",
+    "genre_tags": [
+      "latin hip hop",
+      "reggaeton",
+      "urban latin"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:45:50.532568+00:00"
+  },
+  "6ltqwWgtBaBBXkDAbWih7H": {
+    "artist_name": "Assasin",
+    "genre_tags": [
+      "reggae",
+      "dancehall",
+      "jamaican reggae"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:45:52.322437+00:00"
+  },
+  "6GxQjyvHawrpjyISQgUNpI": {
+    "artist_name": "Rah Gzz",
+    "genre_tags": [
+      "hip hop",
+      "rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:45:53.675967+00:00"
+  },
+  "4gzpq5DPGxSnKTe4SA8HAU": {
+    "artist_name": "Coldplay",
+    "genre_tags": [
+      "alternative rock",
+      "pop rock",
+      "indie pop",
+      "post-britpop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:45:55.738188+00:00"
+  },
+  "3bOV7IH0Lb13ifOUrwACa7": {
+    "artist_name": "Edot Babyy",
+    "genre_tags": [
+      "rap",
+      "hip hop",
+      "drill"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:45:58.158932+00:00"
+  },
+  "5qrzeukNCU5ixZH3LhQi2j": {
+    "artist_name": "Jay Gwuapo",
+    "genre_tags": [
+      "hip hop",
+      "trap",
+      "drill",
+      "new york drill"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:45:59.783370+00:00"
+  },
+  "6ykgQbKcZFy5qoKBU4YiWj": {
+    "artist_name": "Dougie B",
+    "genre_tags": [
+      "hip hop",
+      "brooklyn drill",
+      "rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:46:01.490145+00:00"
+  },
+  "2AMeiDbfU2vonrTkpXDKUu": {
+    "artist_name": "Kay Flock",
+    "genre_tags": [
+      "hip hop",
+      "drill",
+      "bronx drill",
+      "rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:46:03.660891+00:00"
+  },
+  "7hf5PZjVOqTQ2id3PF7I5Y": {
+    "artist_name": "B-Lovee",
+    "genre_tags": [
+      "hip hop",
+      "drill",
+      "new york drill",
+      "rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:46:05.532164+00:00"
+  },
+  "6kQWPGBItT0oMCHZy3M9DN": {
+    "artist_name": "RJMrLA",
+    "genre_tags": [
+      "hip hop",
+      "west coast rap",
+      "rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:46:07.275579+00:00"
+  },
+  "08jCyIC4E6iQjr4nrd1yDA": {
+    "artist_name": "Vinny West",
+    "genre_tags": [
+      "hip hop",
+      "rap",
+      "trap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:46:08.815181+00:00"
+  },
+  "5Juzk12OF6455izbnUr10x": {
+    "artist_name": "26ar",
+    "genre_tags": [
+      "hip hop",
+      "rap",
+      "trap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:46:10.342005+00:00"
+  },
+  "1zkKkDDra0jlsiJYz57P3P": {
+    "artist_name": "Mustafa",
+    "genre_tags": [
+      "hip hop",
+      "rap",
+      "conscious hip hop",
+      "spoken word"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:46:12.370323+00:00"
+  },
+  "13y7CgLHjMVRMDqxdx0Xdo": {
+    "artist_name": "Gucci Mane",
+    "genre_tags": [
+      "hip hop",
+      "trap",
+      "southern hip hop",
+      "rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:46:13.790174+00:00"
+  },
+  "0Njy6yR9LykNKYg9yE23QN": {
+    "artist_name": "Nardo Wick",
+    "genre_tags": [
+      "hip hop",
+      "trap",
+      "rap",
+      "melodic rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:46:15.671799+00:00"
+  },
+  "6RuutbNl5ny8LAf1uSK3fS": {
+    "artist_name": "CEO Trayle",
+    "genre_tags": [
+      "rap",
+      "trap",
+      "atlanta hip hop",
+      "hip hop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:46:17.501022+00:00"
+  },
+  "0EeQBlQJFiAfJeVN2vT9s0": {
+    "artist_name": "Nipsey Hussle",
+    "genre_tags": [
+      "hip hop",
+      "west coast rap",
+      "gangster rap",
+      "rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:46:20.150634+00:00"
+  },
+  "1nzgtKYFckznkcVMR3Gg4z": {
+    "artist_name": "KSI",
+    "genre_tags": [
+      "uk hip hop",
+      "pop rap",
+      "uk pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:46:22.430403+00:00"
+  },
+  "3k13k6CGv7MidIBUoqvUsN": {
+    "artist_name": "Randolph",
+    "genre_tags": [
+      "new age"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:46:23.769537+00:00"
+  },
+  "4kYSro6naA4h99UJvo89HB": {
+    "artist_name": "Cardi B",
+    "genre_tags": [
+      "hip hop",
+      "rap",
+      "trap",
+      "pop rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:46:25.775972+00:00"
+  },
+  "77oGJAObEl8wdAUrknL1gH": {
+    "artist_name": "Bory300",
+    "genre_tags": [
+      "hip hop",
+      "rap",
+      "bronx drill"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:46:30.938110+00:00"
+  },
+  "4MCBfE4596Uoi2O4DtmEMz": {
+    "artist_name": "Juice WRLD",
+    "genre_tags": [
+      "hip hop",
+      "emo rap",
+      "trap",
+      "pop rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:46:33.077625+00:00"
+  },
+  "5SHxzwjek1Pipl1Yk11UHv": {
+    "artist_name": "Tom Grennan",
+    "genre_tags": [
+      "pop",
+      "indie pop",
+      "uk pop",
+      "singer-songwriter"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:46:35.528926+00:00"
+  },
+  "3jksrX4oBklxR78ft8gv3j": {
+    "artist_name": "Plies",
+    "genre_tags": [
+      "hip hop",
+      "southern hip hop",
+      "trap",
+      "rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:46:37.202474+00:00"
+  },
+  "2P5sC9cVZDToPxyomzF1UH": {
+    "artist_name": "Joey Bada$$",
+    "genre_tags": [
+      "hip hop",
+      "east coast hip hop",
+      "conscious hip hop",
+      "rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:46:38.915933+00:00"
+  },
+  "5TM9R6dNoJSMq23yZQD6Ee": {
+    "artist_name": "Don Q",
+    "genre_tags": [
+      "hip hop",
+      "rap",
+      "bronx drill",
+      "trap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:46:40.533232+00:00"
+  },
+  "3tJoFztHeIJkJWMrx0td2f": {
+    "artist_name": "Moneybagg Yo",
+    "genre_tags": [
+      "rap",
+      "hip hop",
+      "trap",
+      "southern hip hop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:46:42.133162+00:00"
+  },
+  "3rO1KMi81CCLjSjkImNtrA": {
+    "artist_name": "CMG The Label",
+    "genre_tags": [
+      "hip hop",
+      "rap",
+      "southern hip hop",
+      "trap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:46:44.033391+00:00"
+  },
+  "4JhbRL6zaItAyzqx4gHTqz": {
+    "artist_name": "22Gz",
+    "genre_tags": [
+      "hip hop",
+      "rap",
+      "brooklyn drill",
+      "trap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:46:45.674711+00:00"
+  },
+  "14CHVeJGrR5xgUGQFV5BVM": {
+    "artist_name": "Fivio Foreign",
+    "genre_tags": [
+      "hip hop",
+      "brooklyn drill",
+      "rap",
+      "trap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:46:47.413106+00:00"
+  },
+  "2SJhf6rTOU53g8yBdAjPby": {
+    "artist_name": "SoFaygo",
+    "genre_tags": [
+      "rap",
+      "trap",
+      "pluggnb",
+      "melodic rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:46:49.568160+00:00"
+  },
+  "491U1PrV1EoQuhM0aUCn9r": {
+    "artist_name": "M Huncho",
+    "genre_tags": [
+      "uk rap",
+      "melodic rap",
+      "trap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:46:51.072916+00:00"
+  },
+  "3dKjmeRZcSUw617CoMzEA0": {
+    "artist_name": "Nafe Smallz",
+    "genre_tags": [
+      "uk rap",
+      "drill",
+      "hip hop",
+      "grime"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:46:52.870172+00:00"
+  },
+  "3nFkdlSjzX9mRTtwJOzDYB": {
+    "artist_name": "JA\u0178-Z",
+    "genre_tags": [
+      "hip hop",
+      "east coast hip hop",
+      "rap",
+      "gangster rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:46:54.672110+00:00"
+  },
+  "7s3eCGNZMrwUQraXlocCBv": {
+    "artist_name": "Bizzy Banks",
+    "genre_tags": [
+      "hip hop",
+      "drill",
+      "brooklyn drill",
+      "rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:46:57.410782+00:00"
+  },
+  "1iJdyDcY98X3GMnUesl7tf": {
+    "artist_name": "Comethazine",
+    "genre_tags": [
+      "rap",
+      "trap",
+      "hip hop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:46:58.880024+00:00"
+  },
+  "3pbi8H08p95NUZ7m6ybxUV": {
+    "artist_name": "Static Major",
+    "genre_tags": [
+      "r&b",
+      "hip hop",
+      "pop rap",
+      "urban contemporary"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:47:00.831484+00:00"
+  },
+  "1U0VLqR5nhfKiS3ngoqeZm": {
+    "artist_name": "daddy's girl",
+    "genre_tags": [
+      "lo-fi",
+      "chillwave",
+      "indie pop",
+      "slowed reverb"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:47:02.642456+00:00"
+  },
+  "2uSVRVjYZ0PlJPdFHnBETu": {
+    "artist_name": "creamy",
+    "genre_tags": [
+      "lo-fi",
+      "chillwave",
+      "slowed and reverb",
+      "indie pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:47:04.411565+00:00"
+  },
+  "2MDj296KJIfgWDNBtHzeFi": {
+    "artist_name": "11:11 Music Group",
+    "genre_tags": [
+      "lo-fi",
+      "chillwave",
+      "slowed reverb",
+      "indie pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:47:07.320940+00:00"
+  },
+  "1WO1hFAkFbeo9tV3uVX7Dy": {
+    "artist_name": "A1 x J1",
+    "genre_tags": [
+      "uk rap",
+      "afroswing",
+      "uk afropop",
+      "hip hop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:47:09.181141+00:00"
+  },
+  "3LIh5lV3zpZkgmO0K6R6bq": {
+    "artist_name": "JBEE",
+    "genre_tags": [
+      "uk hip hop",
+      "rap",
+      "grime"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:47:10.762816+00:00"
+  },
+  "4ocdD0Bi1syVqLs1GiHqQ9": {
+    "artist_name": "Mixtape Madness",
+    "genre_tags": [
+      "uk rap",
+      "drill",
+      "grime",
+      "hip hop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:47:12.374514+00:00"
+  },
+  "3Y2MLcrD3ZQXRXmtn4fZQx": {
+    "artist_name": "SpotemGottem",
+    "genre_tags": [
+      "hip hop",
+      "rap",
+      "southern hip hop",
+      "trap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:47:14.101704+00:00"
+  },
+  "1G9G7WwrXka3Z1r7aIDjI7": {
+    "artist_name": "Outkast",
+    "genre_tags": [
+      "hip hop",
+      "southern hip hop",
+      "rap",
+      "funk rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:47:16.194926+00:00"
+  },
+  "2ORU5xiGsr9qfRKNvZ3UII": {
+    "artist_name": "Zai1k",
+    "genre_tags": [
+      "hip hop",
+      "rap",
+      "pluggnb",
+      "trap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:47:17.945582+00:00"
+  },
+  "6cA0eTMEit4fD6ZbTNoG4p": {
+    "artist_name": "Tre Oh Fie",
+    "genre_tags": [
+      "hip hop",
+      "rap",
+      "trap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:47:19.393877+00:00"
+  },
+  "4V8LLVI7PbaPR0K2TGSxFF": {
+    "artist_name": "Tyler, The Creator",
+    "genre_tags": [
+      "hip hop",
+      "rap",
+      "alternative hip hop",
+      "west coast rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:47:21.187974+00:00"
+  },
+  "6EPlBSH2RSiettczlz7ihV": {
+    "artist_name": "Sleepy Hallow",
+    "genre_tags": [
+      "brooklyn drill",
+      "hip hop",
+      "rap",
+      "trap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:47:22.915778+00:00"
+  },
+  "3GMoVpWJy4smKuxFuFTwXC": {
+    "artist_name": "Roger",
+    "genre_tags": [
+      "hip hop",
+      "west coast rap",
+      "gangsta rap",
+      "r&b"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:47:24.796328+00:00"
+  },
+  "6DPYiyq5kWVQS4RGwxzPC7": {
+    "artist_name": "Dr. Dre",
+    "genre_tags": [
+      "hip hop",
+      "west coast rap",
+      "gangsta rap",
+      "rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:47:26.535591+00:00"
+  },
+  "20qISvAhX20dpIbOOzGK3q": {
+    "artist_name": "Nas",
+    "genre_tags": [
+      "hip hop",
+      "east coast hip hop",
+      "rap",
+      "conscious hip hop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:47:28.376741+00:00"
+  },
+  "7dGJo4pcD2V6oG8kP0tJRR": {
+    "artist_name": "Eminem",
+    "genre_tags": [
+      "hip hop",
+      "rap",
+      "detroit hip hop",
+      "pop rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:47:30.347650+00:00"
+  },
+  "3zpKjsMg2gw1St5WcWoUJN": {
+    "artist_name": "EPMD",
+    "genre_tags": [
+      "hip hop",
+      "east coast hip hop",
+      "hardcore hip hop",
+      "rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:47:32.117867+00:00"
+  },
+  "23DYJsw4uSCguIqiTIDtcN": {
+    "artist_name": "Southside",
+    "genre_tags": [
+      "hip hop",
+      "trap",
+      "rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:47:33.888129+00:00"
+  },
+  "1R4jDezcLcFxrJ9PHNrbG0": {
+    "artist_name": "DaBoii",
+    "genre_tags": [
+      "hip hop",
+      "west coast rap",
+      "rap",
+      "bay area hip hop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:47:36.103519+00:00"
+  },
+  "1pWm8RcyiWZehSnb38i4fM": {
+    "artist_name": "Young Slo-Be",
+    "genre_tags": [
+      "hip hop",
+      "west coast rap",
+      "california rap",
+      "rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:47:38.614919+00:00"
+  },
+  "6FAo7ORAHEzSSf5q10LLfN": {
+    "artist_name": "Lil Mabu",
+    "genre_tags": [
+      "hip hop",
+      "drill",
+      "new york drill",
+      "rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:47:40.561796+00:00"
+  },
+  "22hWz22JAmIhIEp0u1X01L": {
+    "artist_name": "DUSTY LOCANE",
+    "genre_tags": [
+      "brooklyn drill",
+      "hip hop",
+      "rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-18T18:47:42.063348+00:00"
+  },
+  "4XC335ouK6pXyq4QiIb8bP": {
+    "artist_name": "Eliza Rose",
+    "genre_tags": [
+      "uk garage",
+      "dance pop",
+      "house",
+      "electronic"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:05:07.943124+00:00"
+  },
+  "6uJ51uV5rYzu1MJkC4CceI": {
+    "artist_name": "Interplanetary Criminal",
+    "genre_tags": [
+      "uk dance",
+      "bassline",
+      "uk garage",
+      "house"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:05:09.686709+00:00"
+  },
+  "0YinUQ50QDB7ZxSCLyQ40k": {
+    "artist_name": "Mustard",
+    "genre_tags": [
+      "hip hop",
+      "trap",
+      "west coast rap",
+      "rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:05:11.603216+00:00"
+  },
+  "3nViOFa3kZW8OMSNOzwr98": {
+    "artist_name": "Queen Naija",
+    "genre_tags": [
+      "r&b",
+      "pop r&b",
+      "urban contemporary"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:05:13.187831+00:00"
+  },
+  "6AMd49uBDJfhf30Ak2QR5s": {
+    "artist_name": "Coi Leray",
+    "genre_tags": [
+      "pop rap",
+      "hip hop",
+      "trap",
+      "r&b"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:05:15.399199+00:00"
+  },
+  "1pPmIToKXyGdsCF6LmqLmI": {
+    "artist_name": "Rich The Kid",
+    "genre_tags": [
+      "hip hop",
+      "trap",
+      "rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:05:20.494002+00:00"
+  },
+  "2GYIFLUsVVHPPUzOfJndRh": {
+    "artist_name": "Benzz",
+    "genre_tags": [
+      "afrobeats",
+      "afropop",
+      "dancehall"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:05:22.389988+00:00"
+  },
+  "2s0yxtiHiyGe6CY4mbDYFi": {
+    "artist_name": "Remy Boyz",
+    "genre_tags": [
+      "hip hop",
+      "trap",
+      "rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:05:24.353773+00:00"
+  },
+  "5F1aAS1duwlzExnPs3l2Xe": {
+    "artist_name": "Pooh Shiesty",
+    "genre_tags": [
+      "hip hop",
+      "trap",
+      "rap",
+      "memphis hip hop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:05:26.272035+00:00"
+  },
+  "68Bo9uK63cB6aUBDOaFdTj": {
+    "artist_name": "GARYSHAWN",
+    "genre_tags": [
+      "r&b",
+      "hip hop",
+      "trap soul"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:05:28.291108+00:00"
+  },
+  "0du5cEVh5yTK9QJze8zA0C": {
+    "artist_name": "Bruno Mars",
+    "genre_tags": [
+      "pop",
+      "r&b",
+      "soul",
+      "funk"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:05:31.276443+00:00"
+  },
+  "6LXRvV2OAtXF7685fzh3mj": {
+    "artist_name": "Rowdy Rebel",
+    "genre_tags": [
+      "hip hop",
+      "trap",
+      "brooklyn drill",
+      "rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:05:33.182582+00:00"
+  },
+  "3DiDSECUqqY1AuBP8qtaIa": {
+    "artist_name": "Alicia Keys",
+    "genre_tags": [
+      "r&b",
+      "soul",
+      "pop",
+      "neo soul"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:05:34.843391+00:00"
+  },
+  "1zpptQ5p9E7oIfWsfNCf9n": {
+    "artist_name": "Yxng Dave",
+    "genre_tags": [
+      "uk hip hop",
+      "rap",
+      "grime"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:05:36.586126+00:00"
+  },
+  "5o4gKYJ99ROV1yye1v9Sh4": {
+    "artist_name": "Nate Husser",
+    "genre_tags": [
+      "hip hop",
+      "canadian hip hop",
+      "rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:05:40.805586+00:00"
+  },
+  "7d3WFRME3vBY2cgoP38RDo": {
+    "artist_name": "Lil Skies",
+    "genre_tags": [
+      "rap",
+      "hip hop",
+      "melodic rap",
+      "trap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:05:42.627079+00:00"
+  },
+  "2cADQgiLMjNhbsfeN52Bf3": {
+    "artist_name": "Swizz Beatz",
+    "genre_tags": [
+      "hip hop",
+      "rap",
+      "trap",
+      "east coast hip hop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:05:44.771183+00:00"
+  },
+  "3Yn9lP2nlhjqV0dhtYDigs": {
+    "artist_name": "Kam Prada",
+    "genre_tags": [
+      "hip hop",
+      "trap",
+      "rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:05:46.922914+00:00"
+  },
+  "6Xz6ZnGZZ1KKct4jTyKKZv": {
+    "artist_name": "SwitchOTR",
+    "genre_tags": [
+      "uk rap",
+      "uk drill",
+      "hip hop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:05:49.319732+00:00"
+  },
+  "0GeeIVcvGA8GSlWsoY1dkG": {
+    "artist_name": "Vory",
+    "genre_tags": [
+      "rap",
+      "hip hop",
+      "melodic rap",
+      "trap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:05:51.289946+00:00"
+  },
+  "2WoVwexZuODvclzULjPQtm": {
+    "artist_name": "Sampha",
+    "genre_tags": [
+      "uk soul",
+      "neo soul",
+      "indie r&b",
+      "alternative r&b"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:05:53.202400+00:00"
+  },
+  "0bBz5bRBkExaej2HxtVfCw": {
+    "artist_name": "347aidan",
+    "genre_tags": [
+      "bedroom pop",
+      "emo rap",
+      "indie pop",
+      "lo-fi"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:05:54.755923+00:00"
+  },
+  "231l3A9XEtCgGMYcMSls8p": {
+    "artist_name": "Tae Santana",
+    "genre_tags": [
+      "r&b",
+      "hip hop",
+      "trap soul"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:05:56.724409+00:00"
+  },
+  "6tfVJrqicGpxRbz7q6NJ0L": {
+    "artist_name": "Lil Maru",
+    "genre_tags": [
+      "hip hop",
+      "rap",
+      "trap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:05:58.462750+00:00"
+  },
+  "4tYSBptyGeVyZsk8JC4JHZ": {
+    "artist_name": "Shoreline Mafia",
+    "genre_tags": [
+      "hip hop",
+      "west coast rap",
+      "rap",
+      "trap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:06:00.182178+00:00"
+  },
+  "63GIj2yhFvX1Bzphb9JgVb": {
+    "artist_name": "Fenix Flexin",
+    "genre_tags": [
+      "hip hop",
+      "west coast rap",
+      "trap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:06:01.667121+00:00"
+  },
+  "3O7mUqVuHmLJqHXbFiQY62": {
+    "artist_name": "Warhol.SS",
+    "genre_tags": [
+      "hip hop",
+      "trap",
+      "southern hip hop",
+      "rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:06:03.375510+00:00"
+  },
+  "0RESbWvOMyua0yuyVrztJ5": {
+    "artist_name": "Key Glock",
+    "genre_tags": [
+      "hip hop",
+      "rap",
+      "trap",
+      "memphis hip hop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:06:05.894296+00:00"
+  },
+  "4qXC0i02bSFstECuXP2ZpL": {
+    "artist_name": "Blxst",
+    "genre_tags": [
+      "r&b",
+      "hip hop",
+      "rap",
+      "west coast rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:06:07.770094+00:00"
+  },
+  "1PpDfXOUG7gxUjR1quWnwp": {
+    "artist_name": "Amanda Reifer",
+    "genre_tags": [
+      "r&b",
+      "pop",
+      "soul"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:06:09.316463+00:00"
+  },
+  "0JYmighF3zbuA81Di54CZN": {
+    "artist_name": "S-X",
+    "genre_tags": [
+      "uk hip hop",
+      "grime",
+      "trap",
+      "r&b"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:06:11.566881+00:00"
+  },
+  "7A8S43ryYdbWpJKeHRZRcq": {
+    "artist_name": "JACKBOYS",
+    "genre_tags": [
+      "hip hop",
+      "trap",
+      "rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:06:13.133489+00:00"
+  },
+  "1L8lUy3lsKiJ7Ogomq3o44": {
+    "artist_name": "Nazda",
+    "genre_tags": [
+      "ambient",
+      "electronic"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:06:14.477363+00:00"
+  },
+  "69GGBxA162lTqCwzJG5jLp": {
+    "artist_name": "The Chainsmokers",
+    "genre_tags": [
+      "electropop",
+      "edm",
+      "pop",
+      "dance pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:06:16.125958+00:00"
+  },
+  "7arQA31aZVS8yS6zUveWzb": {
+    "artist_name": "CJ",
+    "genre_tags": [
+      "hip hop",
+      "rap",
+      "drill",
+      "pop rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:06:18.202863+00:00"
+  },
+  "5AYeIJIU09BXFjZEyDujtB": {
+    "artist_name": "Crimsons Red",
+    "genre_tags": [
+      "hip hop",
+      "rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:06:19.750064+00:00"
+  },
+  "32phULWb5DHJZbHEUrtSpn": {
+    "artist_name": "Lil 1 DTE",
+    "genre_tags": [
+      "hip hop",
+      "rap",
+      "trap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:06:21.950947+00:00"
+  },
+  "0fdj5elZBnxpcAwHwYX34f": {
+    "artist_name": "Elon Brodie",
+    "genre_tags": [
+      "scottish folk",
+      "folk"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:06:30.989720+00:00"
+  },
+  "44IvvHRk2XF243QLA2VOa8": {
+    "artist_name": "Stunna 4 Vegas",
+    "genre_tags": [
+      "hip hop",
+      "trap",
+      "southern hip hop",
+      "rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:06:32.704380+00:00"
+  },
+  "0NWbwDZY1VkRqFafuQm6wk": {
+    "artist_name": "Mike WiLL Made-It",
+    "genre_tags": [
+      "hip hop",
+      "trap",
+      "southern hip hop",
+      "rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:06:34.738456+00:00"
+  },
+  "6W4vm8P3JFQboO4cvHeqaa": {
+    "artist_name": "Knucks",
+    "genre_tags": [
+      "uk hip hop",
+      "rap",
+      "uk rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:06:38.512559+00:00"
+  },
+  "3WYkULuwVr6K98AQ2s3SYt": {
+    "artist_name": "Young Fanatic",
+    "genre_tags": [
+      "hip hop",
+      "rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:06:41.636970+00:00"
+  },
+  "7FGjkq9WfrRmBFL64ST0p9": {
+    "artist_name": "KillBunk",
+    "genre_tags": [
+      "melodic dubstep",
+      "edm",
+      "bass music"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:06:43.267385+00:00"
+  },
+  "4D75GcNG95ebPtNvoNVXhz": {
+    "artist_name": "AFROJACK",
+    "genre_tags": [
+      "edm",
+      "electro house",
+      "dance pop",
+      "big room house"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:06:45.210488+00:00"
+  },
+  "1ruutHJcECI7cos2n5TqpO": {
+    "artist_name": "Nayer",
+    "genre_tags": [
+      "pop",
+      "dance pop",
+      "latin pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:06:46.945220+00:00"
+  },
+  "71jSVPQ6yskfyvWeiwvT5s": {
+    "artist_name": "S1mba",
+    "genre_tags": [
+      "afrobeats",
+      "uk hip hop",
+      "afro swing",
+      "pop rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:06:48.957021+00:00"
+  },
+  "0FtsMKmZEq8fBWqdSOWtqp": {
+    "artist_name": "03 Greedo",
+    "genre_tags": [
+      "hip hop",
+      "west coast rap",
+      "trap",
+      "rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:06:50.585286+00:00"
+  },
+  "4npEfmQ6YuiwW1GpUmaq3F": {
+    "artist_name": "Ava Max",
+    "genre_tags": [
+      "pop",
+      "dance pop",
+      "electropop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:06:52.225075+00:00"
+  },
+  "7errNsftU8nuNeGJeYTXU1": {
+    "artist_name": "M Skeng",
+    "genre_tags": [
+      "uk drill",
+      "rap",
+      "grime"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:06:54.619771+00:00"
+  },
+  "4Lkdjlpfh3CUgw8dWRqq40": {
+    "artist_name": "Tjay",
+    "genre_tags": [
+      "hip hop",
+      "rap",
+      "melodic rap",
+      "pop rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:06:56.852200+00:00"
+  },
+  "3A63dHvKuavknOcvWVgZA9": {
+    "artist_name": "Ron Suno",
+    "genre_tags": [
+      "hip hop",
+      "drill",
+      "new york drill",
+      "rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:06:59.765984+00:00"
+  },
+  "14AVlxYsgbbSygfGrNbG3n": {
+    "artist_name": "Zay Munna",
+    "genre_tags": [
+      "hip hop",
+      "rap",
+      "trap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:07:01.679184+00:00"
+  },
+  "0ndm6JWcrLhnmrbVzSGi0b": {
+    "artist_name": "Sinoda",
+    "genre_tags": [
+      "hip hop",
+      "rap",
+      "underground hip hop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:07:03.513152+00:00"
+  },
+  "1zxDewzd2j1ZdSBGaYcr0y": {
+    "artist_name": "The Outfield",
+    "genre_tags": [
+      "rock",
+      "pop rock",
+      "new wave",
+      "power pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:07:05.253974+00:00"
+  },
+  "6jeg7JBX9J9097esK752iR": {
+    "artist_name": "Smiley",
+    "genre_tags": [
+      "romanian pop",
+      "hip hop",
+      "pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:07:06.885419+00:00"
+  },
+  "239Y6QdFqVFfdsw6moqSEN": {
+    "artist_name": "Allman Brown",
+    "genre_tags": [
+      "indie pop",
+      "folk pop",
+      "singer-songwriter",
+      "indie folk"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:07:08.903092+00:00"
+  },
+  "1vCWHaC5f2uS3yhpwWbIA6": {
+    "artist_name": "Avicii",
+    "genre_tags": [
+      "edm",
+      "electro house",
+      "progressive house",
+      "dance pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:07:10.567944+00:00"
+  },
+  "1Xylc3o4UrD53lo9CvFvVg": {
+    "artist_name": "Zara Larsson",
+    "genre_tags": [
+      "pop",
+      "dance pop",
+      "r&b",
+      "electropop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:07:12.635829+00:00"
+  },
+  "7uMh23xWiuR7zsNkuNcm2G": {
+    "artist_name": "MNEK",
+    "genre_tags": [
+      "dance pop",
+      "uk pop",
+      "pop",
+      "r&b"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:07:14.428048+00:00"
+  },
+  "3sheRP5aTnYIJzyQdFvsaP": {
+    "artist_name": "Sethii Shmactt",
+    "genre_tags": [
+      "hip hop",
+      "rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:07:16.967542+00:00"
+  },
+  "3XVpDdKav6C6zwlDXPhMEO": {
+    "artist_name": "Kamaiyah",
+    "genre_tags": [
+      "hip hop",
+      "west coast rap",
+      "rap",
+      "trap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:07:18.861318+00:00"
+  },
+  "0A0FS04o6zMoto8OKPsDwY": {
+    "artist_name": "YG",
+    "genre_tags": [
+      "hip hop",
+      "west coast rap",
+      "gangster rap",
+      "trap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:07:21.002742+00:00"
+  },
+  "5A7T1LAGJg5NXySBoIKUmF": {
+    "artist_name": "Che",
+    "genre_tags": [
+      "hip hop",
+      "rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:07:22.444276+00:00"
+  },
+  "0awl5piYwO0CDTHEkCjUhn": {
+    "artist_name": "Nico & Vinz",
+    "genre_tags": [
+      "pop",
+      "afropop",
+      "r&b",
+      "dance pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:07:24.329692+00:00"
+  },
+  "6fxgWYXeYq1k5LBqxagIR9": {
+    "artist_name": "Birdman",
+    "genre_tags": [
+      "hip hop",
+      "southern hip hop",
+      "trap",
+      "rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:07:26.748625+00:00"
+  },
+  "3cniTumSiUysiPWXapGx1i": {
+    "artist_name": "Cutting Crew",
+    "genre_tags": [
+      "new wave",
+      "soft rock",
+      "pop rock",
+      "80s"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:07:28.470184+00:00"
+  },
+  "2RTUTCvo6onsAnheUk3aL9": {
+    "artist_name": "3 Doors Down",
+    "genre_tags": [
+      "post-grunge",
+      "rock",
+      "alternative rock",
+      "hard rock"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:07:30.030133+00:00"
+  },
+  "30I8GIK3UqVyAg58557mdJ": {
+    "artist_name": "Jack Joseph Puig",
+    "genre_tags": [
+      "pop",
+      "rock",
+      "adult contemporary"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:07:32.543172+00:00"
+  },
+  "2p1fiYHYiXz9qi0JJyxBzN": {
+    "artist_name": "Skepta",
+    "genre_tags": [
+      "grime",
+      "uk hip hop",
+      "rap",
+      "hip hop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:07:34.566715+00:00"
+  },
+  "4PNHuWkk4ee6R8WEhFVPf5": {
+    "artist_name": "NoCap",
+    "genre_tags": [
+      "hip hop",
+      "rap",
+      "southern hip hop",
+      "trap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:07:36.197553+00:00"
+  },
+  "4IprNlQiJZUUJhDl0fL2SL": {
+    "artist_name": "Quando Rondo",
+    "genre_tags": [
+      "rap",
+      "trap",
+      "southern hip hop",
+      "melodic rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:07:38.096997+00:00"
+  },
+  "4X8TR9pBFyewFlIDYt1o2s": {
+    "artist_name": "Kevin Powers",
+    "genre_tags": [
+      "country",
+      "americana"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:07:39.706762+00:00"
+  },
+  "7i7uI2gv85mMQZPnLUGx1c": {
+    "artist_name": "KD Baby",
+    "genre_tags": [
+      "afrobeats",
+      "afropop",
+      "dancehall"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:07:42.312829+00:00"
+  },
+  "3aGFCoR8xGN6DKwvdzeSja": {
+    "artist_name": "ILOVEMAKONNEN",
+    "genre_tags": [
+      "hip hop",
+      "rap",
+      "trap",
+      "r&b"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:07:44.324358+00:00"
+  },
+  "4UXqAaa6dQYAk18Lv7PEgX": {
+    "artist_name": "Fall Out Boy",
+    "genre_tags": [
+      "pop punk",
+      "alternative rock",
+      "emo",
+      "pop rock"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:07:49.903677+00:00"
+  },
+  "3Rx4PJ7SP6unkOk5elPUK7": {
+    "artist_name": "Money Man",
+    "genre_tags": [
+      "hip hop",
+      "trap",
+      "rap",
+      "southern hip hop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:07:51.898990+00:00"
+  },
+  "07d5etnpjriczFBB8pxmRe": {
+    "artist_name": "BJ The Chicago Kid",
+    "genre_tags": [
+      "r&b",
+      "soul",
+      "neo soul",
+      "urban contemporary"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:07:53.806267+00:00"
+  },
+  "1bPxKZtCdjB1aj1csBJpdS": {
+    "artist_name": "Lil Reese",
+    "genre_tags": [
+      "chicago rap",
+      "hip hop",
+      "trap",
+      "drill"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:07:55.505078+00:00"
+  },
+  "2tIP7SsRs7vjIcLrU85W8J": {
+    "artist_name": "The Kid LAROI",
+    "genre_tags": [
+      "pop rap",
+      "melodic rap",
+      "australian hip hop",
+      "emo rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:08:01.636154+00:00"
+  },
+  "6MPCFvOQv5cIGfw3jODMF0": {
+    "artist_name": "Internet Money",
+    "genre_tags": [
+      "hip hop",
+      "trap",
+      "rap",
+      "melodic rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:08:04.035226+00:00"
+  },
+  "4qBgvVog0wzW75IQ48mU7v": {
+    "artist_name": "KYLE",
+    "genre_tags": [
+      "pop rap",
+      "indie pop rap",
+      "west coast rap",
+      "pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:08:06.182530+00:00"
+  },
+  "0cGUm45nv7Z6M6qdXYQGTX": {
+    "artist_name": "Kehlani",
+    "genre_tags": [
+      "r&b",
+      "pop r&b",
+      "neo soul",
+      "urban contemporary"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:08:09.204183+00:00"
+  },
+  "1tqhsYv8yBBdwANFNzHtcr": {
+    "artist_name": "Lil Dicky",
+    "genre_tags": [
+      "hip hop",
+      "comedy rap",
+      "pop rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:08:11.541127+00:00"
+  },
+  "7f5Zgnp2spUuuzKplmRkt7": {
+    "artist_name": "Lost Frequencies",
+    "genre_tags": [
+      "dance pop",
+      "edm",
+      "tropical house",
+      "deep house"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:08:13.124383+00:00"
+  },
+  "6ydoSd3N2mwgwBHtF6K7eX": {
+    "artist_name": "Calum Scott",
+    "genre_tags": [
+      "pop",
+      "uk pop",
+      "adult contemporary",
+      "singer-songwriter"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:08:17.010312+00:00"
+  },
+  "7uaIm6Pw7xplS8Dy06V6pT": {
+    "artist_name": "Trevor Daniel",
+    "genre_tags": [
+      "pop",
+      "indie pop",
+      "bedroom pop",
+      "r&b"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:08:18.582742+00:00"
+  },
+  "1zNqDE7qDGCsyzJwohVaoX": {
+    "artist_name": "Anne-Marie",
+    "genre_tags": [
+      "pop",
+      "dance pop",
+      "electropop",
+      "uk pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:08:21.639922+00:00"
+  },
+  "5fyDppLDl1juIu1BcUT5zh": {
+    "artist_name": "Digital Farm Animals",
+    "genre_tags": [
+      "dance pop",
+      "electropop",
+      "edm",
+      "uk dance"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:08:23.501673+00:00"
+  },
+  "32dh4IR61XDw1XhDpD2Faw": {
+    "artist_name": "LMB DG",
+    "genre_tags": [
+      "hip hop",
+      "trap",
+      "drill",
+      "rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:08:25.103817+00:00"
+  },
+  "0hCNtLu0JehylgoiP8L4Gh": {
+    "artist_name": "Nicki Minaj",
+    "genre_tags": [
+      "hip hop",
+      "pop rap",
+      "trap",
+      "rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:08:26.992277+00:00"
+  },
+  "6C1ohJrd5VydigQtaGy5Wa": {
+    "artist_name": "Joyner Lucas",
+    "genre_tags": [
+      "hip hop",
+      "rap",
+      "east coast hip hop",
+      "conscious hip hop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:08:28.724874+00:00"
+  },
+  "5zctI4wO9XSKS8XwcnqEHk": {
+    "artist_name": "Lil Mosey",
+    "genre_tags": [
+      "hip hop",
+      "rap",
+      "melodic rap",
+      "trap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:08:30.707865+00:00"
+  },
+  "6ASri4ePR7RlsvIQgWPJpS": {
+    "artist_name": "iann dior",
+    "genre_tags": [
+      "rap",
+      "melodic rap",
+      "pop rap",
+      "emo rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:08:32.471160+00:00"
+  },
+  "6TIYQ3jFPwQSRmorSezPxX": {
+    "artist_name": "mgk",
+    "genre_tags": [
+      "pop punk",
+      "alternative rock",
+      "rap rock",
+      "emo"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:08:34.511311+00:00"
+  },
+  "4exLIFE8sISLr28sqG1qNX": {
+    "artist_name": "Travis Barker",
+    "genre_tags": [
+      "pop punk",
+      "punk",
+      "rock",
+      "hip hop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:08:36.524124+00:00"
+  },
+  "1XlLhtgJjC4ROQZilBZAvw": {
+    "artist_name": "Nic D",
+    "genre_tags": [
+      "pop rap",
+      "indie pop",
+      "bedroom pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:08:38.699237+00:00"
+  },
+  "2cFrymmkijnjDg9SS92EPM": {
+    "artist_name": "blackbear",
+    "genre_tags": [
+      "pop",
+      "emo pop",
+      "indie pop",
+      "electropop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:08:40.767005+00:00"
+  },
+  "07YZf4WDAMNwqr4jfgOZ8y": {
+    "artist_name": "Jason Derulo",
+    "genre_tags": [
+      "pop",
+      "dance pop",
+      "r&b",
+      "electropop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:08:42.512383+00:00"
+  },
+  "4IJczjB0fJ04gs4uvP0Fli": {
+    "artist_name": "Gym Class Heroes",
+    "genre_tags": [
+      "pop rap",
+      "alternative hip hop",
+      "indie pop",
+      "pop rock"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:08:44.482022+00:00"
+  },
+  "2NhdGz9EDv2FeUw6udu2g1": {
+    "artist_name": "The Wanted",
+    "genre_tags": [
+      "pop",
+      "dance pop",
+      "boy band",
+      "uk pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:08:46.200743+00:00"
+  },
+  "08Ld63UgKrJ0nZnCkzHtzc": {
+    "artist_name": "Project Pat",
+    "genre_tags": [
+      "hip hop",
+      "southern hip hop",
+      "memphis rap",
+      "trap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:08:48.131015+00:00"
+  },
+  "7jVv8c5Fj3E9VhNjxT4snq": {
+    "artist_name": "Lil Nas X",
+    "genre_tags": [
+      "pop rap",
+      "hip hop",
+      "pop",
+      "trap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:08:50.055021+00:00"
+  },
+  "0LcJLqbBmaGUft1e9Mm8HV": {
+    "artist_name": "ABBA",
+    "genre_tags": [
+      "pop",
+      "disco",
+      "europop",
+      "classic pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:08:51.625006+00:00"
+  },
+  "3JhNCzhSMTxs9WLGJJxWOY": {
+    "artist_name": "Macklemore",
+    "genre_tags": [
+      "hip hop",
+      "pop rap",
+      "rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:08:53.136030+00:00"
+  },
+  "4myTppRgh0rojLxx8RycOp": {
+    "artist_name": "Ryan Lewis",
+    "genre_tags": [
+      "hip hop",
+      "pop rap",
+      "northwest hip hop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:08:55.083861+00:00"
+  },
+  "6WLvgbfYXQPO396oJEYCsi": {
+    "artist_name": "Macklemore & Ryan Lewis",
+    "genre_tags": [
+      "hip hop",
+      "pop rap",
+      "indie hip hop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:08:56.871620+00:00"
+  },
+  "4e0nWw2r4BoQSKPQ2zpU13": {
+    "artist_name": "Ray Dalton",
+    "genre_tags": [
+      "pop",
+      "soul",
+      "r&b"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:08:58.373715+00:00"
+  },
+  "0VRj0yCOv2FXJNP47XQnx5": {
+    "artist_name": "Quavo",
+    "genre_tags": [
+      "hip hop",
+      "trap",
+      "rap",
+      "atl hip hop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:09:00.262907+00:00"
+  },
+  "0bDKQABi120IBDEudDI2gW": {
+    "artist_name": "Godwin",
+    "genre_tags": [
+      "indie pop",
+      "alternative pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:09:02.249080+00:00"
+  },
+  "1WsYCXdezMjn0KoIrLvMmC": {
+    "artist_name": "Ed Sheeran & Justin Bieber",
+    "genre_tags": [
+      "pop",
+      "dance pop",
+      "uk pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:09:03.836054+00:00"
+  },
+  "3fyhhXHbGVLuSHFk2SYx4I": {
+    "artist_name": "Popp Hunna",
+    "genre_tags": [
+      "hip hop",
+      "rap",
+      "drill",
+      "east coast hip hop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:09:05.531121+00:00"
+  },
+  "15ZjD8Gus20Miqw3fdOaXX": {
+    "artist_name": "Stunna Gambino",
+    "genre_tags": [
+      "hip hop",
+      "rap",
+      "trap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:09:07.066913+00:00"
+  },
+  "6bS1ddLkqrK5Jl6GyKK4j2": {
+    "artist_name": "OG Bobby Billions",
+    "genre_tags": [
+      "hip hop",
+      "rap",
+      "trap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:09:08.689862+00:00"
+  },
+  "4xRYI6VqpkE3UwrDrAZL8L": {
+    "artist_name": "Logic",
+    "genre_tags": [
+      "hip hop",
+      "rap",
+      "conscious hip hop",
+      "east coast hip hop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:09:10.704566+00:00"
+  },
+  "1njUvvmjt6tDOCBiwY90T8": {
+    "artist_name": "Je$$e",
+    "genre_tags": [
+      "hip hop",
+      "trap",
+      "rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:09:12.370713+00:00"
+  },
+  "1jIVEaq8GmqMYb8nFNAZgb": {
+    "artist_name": "Seezyn",
+    "genre_tags": [
+      "indie pop",
+      "alternative r&b",
+      "indie soul",
+      "lo-fi"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:09:14.787762+00:00"
+  },
+  "4q3ewBCX7sLwd24euuV69X": {
+    "artist_name": "Bad Bunny",
+    "genre_tags": [
+      "reggaeton",
+      "latin trap",
+      "urbano latino",
+      "latin pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:09:16.609164+00:00"
+  },
+  "1McMsnEElThX1knmY4oliG": {
+    "artist_name": "Olivia Rodrigo",
+    "genre_tags": [
+      "pop",
+      "indie pop",
+      "pop rock",
+      "bedroom pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:09:18.967861+00:00"
+  },
+  "4wP1kxjUsc9IR4Iy2smL7o": {
+    "artist_name": "Trinidad Cardona",
+    "genre_tags": [
+      "latin pop",
+      "r&b",
+      "pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:09:21.004931+00:00"
+  },
+  "4AcHt3JxKy59IX7JNNlZn4": {
+    "artist_name": "Fitz and The Tantrums",
+    "genre_tags": [
+      "indie pop",
+      "pop rock",
+      "neo soul",
+      "dance pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:09:22.828518+00:00"
+  },
+  "5nki7yRhxgM509M5ADlN1p": {
+    "artist_name": "Oliver Heldens",
+    "genre_tags": [
+      "house",
+      "electro house",
+      "edm",
+      "future house",
+      "dance pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:09:24.694888+00:00"
+  },
+  "5QDWs6ykbQA7qcqw7I2sTm": {
+    "artist_name": "Danny Shah",
+    "genre_tags": [
+      "funk",
+      "soul",
+      "r&b"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:09:29.274969+00:00"
+  },
+  "5QdEbQJ3ylBnc3gsIASAT5": {
+    "artist_name": "G Herbo",
+    "genre_tags": [
+      "chicago rap",
+      "hip hop",
+      "rap",
+      "trap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:09:31.404305+00:00"
+  },
+  "1anyVhU62p31KFi8MEzkbf": {
+    "artist_name": "Chance the Rapper",
+    "genre_tags": [
+      "chicago rap",
+      "conscious hip hop",
+      "hip hop",
+      "rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:09:33.233377+00:00"
+  },
+  "2wY79sveU1sp5g7SokKOiI": {
+    "artist_name": "Sam Smith",
+    "genre_tags": [
+      "pop",
+      "soul",
+      "uk pop",
+      "dance pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:09:36.283623+00:00"
+  },
+  "4GNC7GD6oZMSxPGyXy4MNB": {
+    "artist_name": "Lewis Capaldi",
+    "genre_tags": [
+      "pop",
+      "sad indie pop",
+      "scottish pop",
+      "acoustic pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:09:38.149615+00:00"
+  },
+  "6WY7D3jk8zTrHtmkqqo5GI": {
+    "artist_name": "Maren Morris",
+    "genre_tags": [
+      "country pop",
+      "country",
+      "pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:09:39.983183+00:00"
+  },
+  "6vdMPayKk8YJxxeNP5oMCb": {
+    "artist_name": "Chamillionaire",
+    "genre_tags": [
+      "hip hop",
+      "rap",
+      "southern hip hop",
+      "dirty south"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:09:41.552247+00:00"
+  },
+  "53B8dEQzmtefvkdCAkO0YR": {
+    "artist_name": "Krayzie Bone",
+    "genre_tags": [
+      "hip hop",
+      "rap",
+      "gangsta rap",
+      "midwest hip hop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:09:46.808030+00:00"
+  },
+  "27T030eWyCQRmDyuvr1kxY": {
+    "artist_name": "Scorpions",
+    "genre_tags": [
+      "hard rock",
+      "heavy metal",
+      "classic rock",
+      "album rock"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:09:48.478806+00:00"
+  },
+  "5CiGnKThu5ctn9pBxv7DGa": {
+    "artist_name": "benny blanco",
+    "genre_tags": [
+      "pop",
+      "indie pop",
+      "dance pop",
+      "electropop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:09:50.001775+00:00"
+  },
+  "26VFTg2z8YR0cCuwLzESi2": {
+    "artist_name": "Halsey",
+    "genre_tags": [
+      "pop",
+      "electropop",
+      "indie pop",
+      "alt pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:09:51.668559+00:00"
+  },
+  "6LuN9FCkKOj5PcnpouEgny": {
+    "artist_name": "Khalid",
+    "genre_tags": [
+      "pop",
+      "r&b",
+      "indie pop",
+      "pop soul"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:09:54.199398+00:00"
+  },
+  "4yvcSjfu4PC0CYQyLy4wSq": {
+    "artist_name": "Glass Animals",
+    "genre_tags": [
+      "indie pop",
+      "psychedelic pop",
+      "alternative r&b",
+      "dream pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:09:56.078298+00:00"
+  },
+  "4tZwfgrHOc3mvqYlEYSvVi": {
+    "artist_name": "Daft Punk",
+    "genre_tags": [
+      "electronic",
+      "house",
+      "french house",
+      "edm",
+      "dance"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:09:57.916003+00:00"
+  },
+  "1vo8zHmO1KzkuU9Xxh6J7W": {
+    "artist_name": "MOTi",
+    "genre_tags": [
+      "edm",
+      "electro house",
+      "progressive house",
+      "dance pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:09:59.644468+00:00"
+  },
+  "2EIrliVU8gaMt0miwu4ITc": {
+    "artist_name": "JGUAR",
+    "genre_tags": [
+      "edm",
+      "electronic",
+      "dance pop",
+      "club"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:10:01.716430+00:00"
+  },
+  "4pADjHPWyrlAF0FA7joK2H": {
+    "artist_name": "Jay Sean",
+    "genre_tags": [
+      "r&b",
+      "pop",
+      "uk r&b",
+      "dance pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:10:05.906295+00:00"
+  },
+  "3CjlHNtplJyTf9npxaPl5w": {
+    "artist_name": "CHVRCHES",
+    "genre_tags": [
+      "indie pop",
+      "synth-pop",
+      "electropop",
+      "alternative pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:10:07.830502+00:00"
+  },
+  "39mHYiNmLR7p8PXNG8Wll6": {
+    "artist_name": "Remy Ma",
+    "genre_tags": [
+      "hip hop",
+      "rap",
+      "east coast hip hop",
+      "trap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:10:09.753318+00:00"
+  },
+  "4R529xQ7WQfRpSEXaHFbRg": {
+    "artist_name": "InfaRed",
+    "genre_tags": [
+      "hip hop",
+      "rap",
+      "uk hip hop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:10:11.789125+00:00"
+  },
+  "6fWVd57NKTalqvmjRd2t8Z": {
+    "artist_name": "24kGoldn",
+    "genre_tags": [
+      "pop rap",
+      "hip hop",
+      "emo rap",
+      "pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:10:13.524227+00:00"
+  },
+  "1vyhD5VmyZ7KMfW5gqLgo5": {
+    "artist_name": "J Balvin",
+    "genre_tags": [
+      "reggaeton",
+      "latin pop",
+      "urban latino",
+      "latin trap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:10:15.286386+00:00"
+  },
+  "2o08sCWF5yyo2G4DCiT7T9": {
+    "artist_name": "HVME",
+    "genre_tags": [
+      "dance pop",
+      "uk dance",
+      "house",
+      "edm"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:10:18.865178+00:00"
+  },
+  "0c173mlxpT3dSFRgMO8XPh": {
+    "artist_name": "Big Sean",
+    "genre_tags": [
+      "hip hop",
+      "rap",
+      "detroit hip hop",
+      "pop rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:10:21.050773+00:00"
+  },
+  "34Y0ldeyUv7jBvukWOGASO": {
+    "artist_name": "Bobby Shmurda",
+    "genre_tags": [
+      "hip hop",
+      "trap",
+      "east coast hip hop",
+      "gangster rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:10:30.166081+00:00"
+  },
+  "4TEJudQY2pXxVHPE3gD2EU": {
+    "artist_name": "BlocBoy JB",
+    "genre_tags": [
+      "hip hop",
+      "trap",
+      "memphis hip hop",
+      "rap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:10:31.839049+00:00"
+  },
+  "6Ad91Jof8Niiw0lGLLi3NW": {
+    "artist_name": "YUNGBLUD",
+    "genre_tags": [
+      "alternative rock",
+      "pop punk",
+      "punk",
+      "indie rock"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:10:33.421839+00:00"
+  },
+  "1gWjcmBsveEYMxOZ0VRi32": {
+    "artist_name": "Original Koffee",
+    "genre_tags": [
+      "reggae",
+      "dancehall",
+      "reggae fusion"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:10:35.595447+00:00"
+  },
+  "2NM1t8dMvgeu9Lfl06574g": {
+    "artist_name": "Mishaal Tamer",
+    "genre_tags": [
+      "arabic pop",
+      "khaleeji",
+      "pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:10:38.672183+00:00"
+  },
+  "6nVcHLIgY5pE2YCl8ubca1": {
+    "artist_name": "JHAYCO",
+    "genre_tags": [
+      "reggaeton",
+      "latin pop",
+      "trap latino",
+      "urbano latino"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:10:41.431637+00:00"
+  },
+  "1Oa0bMld0A3u5OTYfMzp5h": {
+    "artist_name": "Nate Dogg",
+    "genre_tags": [
+      "hip hop",
+      "west coast rap",
+      "gangsta rap",
+      "r&b"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:10:43.269559+00:00"
+  },
+  "4ETSs924pXMzjIeD6E9b4u": {
+    "artist_name": "Surfaces",
+    "genre_tags": [
+      "indie pop",
+      "chill pop",
+      "bedroom pop",
+      "surf pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:10:44.883612+00:00"
+  },
+  "5a1FUf7Rdo1ZrgETEWWMmh": {
+    "artist_name": "Logic?",
+    "genre_tags": [
+      "hip hop",
+      "rap",
+      "east coast hip hop",
+      "conscious hip hop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:10:46.765972+00:00"
+  },
+  "3EaBhmerHtKwqpx5CGoxZV": {
+    "artist_name": "Castro",
+    "genre_tags": [
+      "hip hop",
+      "rap",
+      "trap"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:10:48.285077+00:00"
+  },
+  "2wUjUUtkb5lvLKcGKsKqsR": {
+    "artist_name": "Alessia Cara",
+    "genre_tags": [
+      "canadian pop",
+      "indie pop",
+      "pop",
+      "r&b"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:10:49.824281+00:00"
+  },
+  "5WUlDfRSoLAfcVSX1WnrxN": {
+    "artist_name": "Sia",
+    "genre_tags": [
+      "pop",
+      "dance pop",
+      "electropop",
+      "indie pop"
+    ],
+    "data_source": "model_inferred",
+    "resolved_at": "2026-07-20T15:10:51.463340+00:00"
+  }
+}
