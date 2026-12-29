@@ -1,13 +1,15 @@
 # Spotify Sorter
 
-Sorts the songs in a Spotify "Liked Songs" library into EDM/Party, Country and Indie/Dream Pop using the Claude API. Songs that don't fit are excluded, and uncertain ones go to a review queue instead of being guessed.
+Classifies Spotify songs as EDM/Party, Country or Indie/Dream Pop using the Claude API. Songs that don't fit are excluded, and uncertain ones are marked for review instead of being guessed.
+
+> **Status: in progress.** The classifier works on single songs and on a 12-song test set. It doesn't run over a whole library or create playlists yet.
 
 ## How it works
 
 1. **Collect genres.** `build_genre_cache.py` reads your liked songs and looks up each artist's genre tags on Spotify. When Spotify returns none, Claude infers them, and the entry is marked `model_inferred`.
 2. **Classify.** `classifier.py` sends the song and its tags to Claude with a [written rulebook](docs/decision_contract.md). Claude must answer through a fixed schema: category, confidence, reason and route.
-3. **Route.** Confidence of 70 or more is filed automatically. Anything lower goes to review.
-4. **Check.** `run_calibration.py` runs the classifier on 12 songs I labeled by hand, including deliberately ambiguous ones, and reports each pass or fail.
+3. **Route.** Each song is marked `auto-file` or `review-queue`. When its genres were inferred, the code sends anything under 70 to review. When they are confirmed, it follows the route Claude returns.
+4. **Check.** `run_calibration.py` runs the classifier on 12 songs I labeled by hand, including deliberately ambiguous ones, and reports each pass or fail. These songs use confirmed genre tags.
 
 ## Design choices
 
@@ -37,6 +39,9 @@ python -m unittest discover -s tests -v
 
 ## Limits
 
-- It classifies songs but does not create or fill playlists yet.
-- Because of the 20-point penalty, a song with inferred genres needs a raw score of 90 or more to be filed automatically, so many songs go to review.
-- Twelve labeled songs catch rule mistakes, but they are too few to measure accuracy.
+- Because of the 20-point penalty, a song with inferred genres needs a raw score of 90 or more to be marked `auto-file`.
+- Twelve labeled songs catch rule mistakes, but they are too few to measure accuracy, and they don't test the inferred genres.
+
+## AI use
+
+I built this with Claude Code as a coding assistant. The genre rules, the labeled test songs and the choice to trust inferred data less are mine.
